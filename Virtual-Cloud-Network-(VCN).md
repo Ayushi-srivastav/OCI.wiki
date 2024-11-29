@@ -34,7 +34,7 @@ than click on start VCN wizard
 ![image](https://github.com/user-attachments/assets/04ae0599-e5a5-417f-889e-91c5b6b91c47)
 
 
-(a) Now enter **VCN name**
+(a) Enter **VCN name**
 
 (b) Select **compartment** 
 
