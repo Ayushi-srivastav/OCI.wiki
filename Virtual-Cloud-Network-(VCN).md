@@ -51,6 +51,30 @@ than click on start VCN wizard
 ![image](https://github.com/user-attachments/assets/ea5ab866-02bd-4f7d-be53-ccd51f5b7df8)
 
 
+click Next
+
+(e) Review and create VCN
+
+![image](https://github.com/user-attachments/assets/53fcf930-593d-4c81-a5e5-5b3435bca51e)
+
+![image](https://github.com/user-attachments/assets/79a6a663-d1a0-4188-b14c-e3efde5383f5)
+
+click on "create"
+
+![image](https://github.com/user-attachments/assets/a77d59d0-d953-4fcd-9c84-a1ea868f7813)
+
+
+Click on view VCN
+
+(f) Now VCN is created
+
+![image](https://github.com/user-attachments/assets/9a6b346a-35b8-4857-b4ec-72003b226a5e)
+
+
+
+
+
+
 
 
 
