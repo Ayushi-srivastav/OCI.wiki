@@ -36,11 +36,25 @@ than click on start VCN wizard
 ![image](https://github.com/user-attachments/assets/04ae0599-e5a5-417f-889e-91c5b6b91c47)
 
 
-##### Now enter VCN name
-##### Select compartment 
+ (a) Now enter VCN name
+ (b) Select compartment 
 
 
 ![image](https://github.com/user-attachments/assets/47c50784-f521-4fce-8137-840c4ce126f9)
+
+
+(c) Enter VCN IP address
+
+![image](https://github.com/user-attachments/assets/78ccec01-f859-40de-9728-73e2e86a0887)
+
+
+(d) Enter Public subnet IP and Private subnet IP
+
+![image](https://github.com/user-attachments/assets/ea5ab866-02bd-4f7d-be53-ccd51f5b7df8)
+
+
+
+
 
 
 
