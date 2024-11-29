@@ -2,15 +2,15 @@
 
 ## Steps to create VCN
 
-### Step 1
- Click on the Burger Menu in left side, select Networking than go to the **virtual cloud networks**
+### Step 1 - Browse the VCN service
+Click on the Burger Menu in left side, select Networking than go to the **virtual cloud networks**
 
 
 
 ![image](https://github.com/user-attachments/assets/fdb993e0-5bd9-4c42-a551-5a81261306ff)
 
-### Step 2 
-#### Select **Start VCN wizard** 
+### Step 2 Start VCN wizard*
+Select **Start VCN wizard** 
 
 
 
