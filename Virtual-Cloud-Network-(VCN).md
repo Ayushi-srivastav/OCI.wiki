@@ -34,25 +34,25 @@ than click on start VCN wizard
 ![image](https://github.com/user-attachments/assets/04ae0599-e5a5-417f-889e-91c5b6b91c47)
 
 
-(a) Now enter VCN name
+(a) Now enter **VCN name**
 
-(b) Select compartment 
+(b) Select **compartment** 
 
 
 ![image](https://github.com/user-attachments/assets/47c50784-f521-4fce-8137-840c4ce126f9)
 
 
-(c) Enter VCN IP address
+(c) Enter **VCN IP address**
 
 ![image](https://github.com/user-attachments/assets/78ccec01-f859-40de-9728-73e2e86a0887)
 
 
-(d) Enter Public subnet IP and Private subnet IP
+(d) Enter **Public subnet IP** and **Private subnet IP**
 
 ![image](https://github.com/user-attachments/assets/ea5ab866-02bd-4f7d-be53-ccd51f5b7df8)
 
 
-click Next
+click **Next**
 
 (e) Review and create VCN
 
@@ -60,12 +60,12 @@ click Next
 
 ![image](https://github.com/user-attachments/assets/79a6a663-d1a0-4188-b14c-e3efde5383f5)
 
-click on "create"
+click on "**create**"
 
 ![image](https://github.com/user-attachments/assets/a77d59d0-d953-4fcd-9c84-a1ea868f7813)
 
 
-Click on view VCN
+Click on **view VCN**
 
 (f) Now VCN is created
 
