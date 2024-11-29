@@ -1,0 +1,48 @@
+# How to create VCN
+
+## Steps to create VCN
+
+### Step 1
+#### Click on the Burger Menu in left side, select Networking than go to the **virtual cloud networks**
+
+
+
+![image](https://github.com/user-attachments/assets/fdb993e0-5bd9-4c42-a551-5a81261306ff)
+
+### Step 2 
+#### Select **Start VCN wizard** 
+
+
+
+![image](https://github.com/user-attachments/assets/e85905f0-fe1b-4e65-a2f9-e29b9c1f5680)
+
+###Step 3
+#### Select **Create VCN with Internet connectivity**
+**than click on start VCN wizard**
+
+
+
+
+![image](https://github.com/user-attachments/assets/2ef62248-db79-46ad-8f47-c53fb676ac98)
+ 
+
+### Step 4
+#### Configuration page will open
+**Enter all the Details related to create VCN**
+
+
+
+![image](https://github.com/user-attachments/assets/04ae0599-e5a5-417f-889e-91c5b6b91c47)
+
+
+##### Now enter VCN name
+##### Select compartment 
+
+
+![image](https://github.com/user-attachments/assets/47c50784-f521-4fce-8137-840c4ce126f9)
+
+
+
+
+
+
