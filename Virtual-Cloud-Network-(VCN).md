@@ -35,6 +35,7 @@ than click on start VCN wizard
 
 
 (a) Now enter VCN name
+
 (b) Select compartment 
 
 
