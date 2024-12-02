@@ -40,7 +40,7 @@ Select the edit option located in right corner under the placement section.
 
 (d) Security
    
-   No changes
+   No need to enable security (as general)
 
 (e) Image & Shape
 
