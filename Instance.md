@@ -53,13 +53,29 @@ Select the edit option located in right corner under the placement section.
 
 ![image](https://github.com/user-attachments/assets/2c762ab2-447f-4049-bcc2-ac3c0bf7038f)
 
-  Than **Select Image**
+  Than **Select an Image**
 
 ![image](https://github.com/user-attachments/assets/37f7dee2-1270-427d-aba1-e55ec83be5e7)
 
   & choose **Image name**
 
 ![image](https://github.com/user-attachments/assets/d96dad5a-be9b-4447-b9c8-1704a3207404)
+
+ than click on **select image**
+
+After that, select **change shape** to choose compatible shape for the particular image
+
+![image](https://github.com/user-attachments/assets/0fdb51be-c9a4-4c07-8358-0677a47015b5)
+
+under Browsw all shape
+ select **Instance type**
+  & **shape name** 
+
+![image](https://github.com/user-attachments/assets/1e1cf8a5-e2e4-46f7-bc75-a9e494ccb75f)
+
+
+
+
 
 
 
