@@ -28,6 +28,7 @@ Select the edit option located in right corner under the placement section.
 ![image](https://github.com/user-attachments/assets/b5bc3349-23eb-4c66-a870-045a9f2f1255)
 
 - Choose Ad (availability Domain)
+
   Click on **show advanced options**,
   Than select
 - on-demand capacity &
@@ -36,6 +37,23 @@ Select the edit option located in right corner under the placement section.
 ![image](https://github.com/user-attachments/assets/e79bc2c7-9acf-4e19-a7d2-f70a59f65dde)
 
 ![image](https://github.com/user-attachments/assets/6e0a0702-7f59-4633-90bb-cc4d64cbbe82)
+
+(d) Image & Shape
+
+    Select the edit option located in right corner under the **Image & Shape** section.
+
+![image](https://github.com/user-attachments/assets/0a9a0a8d-9903-4d36-b4de-64ffe6ffd09b)
+  
+  Click on **Change Image** option 
+    
+
+![image](https://github.com/user-attachments/assets/2c762ab2-447f-4049-bcc2-ac3c0bf7038f)
+
+![image](https://github.com/user-attachments/assets/37f7dee2-1270-427d-aba1-e55ec83be5e7)
+
+![image](https://github.com/user-attachments/assets/d96dad5a-be9b-4447-b9c8-1704a3207404)
+
+
 
 
 
