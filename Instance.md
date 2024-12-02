@@ -15,14 +15,22 @@ Than click on **create instance**
 
 ## Fill out all required details
 
-Enter name
+(a) Enter **name**
 
-select location of compartment for instance
+(b) select **location of compartment** for instance
 
 ![image](https://github.com/user-attachments/assets/6c50a575-0032-4e4b-b225-e94a7b8bdb7d)
 
+(c) Placement of Instance
+
+Select the edit option located in right corner under the placement section.
+
 ![image](https://github.com/user-attachments/assets/b5bc3349-23eb-4c66-a870-045a9f2f1255)
-![image](https://github.com/user-attachments/assets/8a447dac-95a3-4052-9251-0580263c1b8a)
+
+- Choose Ad (availability Domain)
+- on-demand capacity &
+- FD (fault Domain)
+
 ![image](https://github.com/user-attachments/assets/e79bc2c7-9acf-4e19-a7d2-f70a59f65dde)
 
 
