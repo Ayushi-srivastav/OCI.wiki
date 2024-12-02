@@ -15,6 +15,10 @@ Than click on **create instance**
 
 ## Fill out all required details
 
+Enter name
+
+select location of compartment for instance
+
 ![image](https://github.com/user-attachments/assets/6c50a575-0032-4e4b-b225-e94a7b8bdb7d)
 
 
