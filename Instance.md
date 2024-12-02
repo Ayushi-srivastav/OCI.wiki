@@ -38,7 +38,11 @@ Select the edit option located in right corner under the placement section.
 
 ![image](https://github.com/user-attachments/assets/6e0a0702-7f59-4633-90bb-cc4d64cbbe82)
 
-(d) Image & Shape
+(d) Security
+   
+   No changes
+
+(e) Image & Shape
 
     Select the edit option located in right corner under the **Image & Shape** section.
 
