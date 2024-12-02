@@ -53,7 +53,11 @@ Select the edit option located in right corner under the placement section.
 
 ![image](https://github.com/user-attachments/assets/2c762ab2-447f-4049-bcc2-ac3c0bf7038f)
 
+  Than **Select Image**
+
 ![image](https://github.com/user-attachments/assets/37f7dee2-1270-427d-aba1-e55ec83be5e7)
+
+  & choose **Image name**
 
 ![image](https://github.com/user-attachments/assets/d96dad5a-be9b-4447-b9c8-1704a3207404)
 
