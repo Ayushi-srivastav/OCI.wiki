@@ -46,6 +46,7 @@ Select the edit option located in right corner under the placement section.
 
     Select the edit option located in right corner under the **Image & Shape** section.
 
+
 ![image](https://github.com/user-attachments/assets/0a9a0a8d-9903-4d36-b4de-64ffe6ffd09b)
   
   Click on **Change Image** option 
