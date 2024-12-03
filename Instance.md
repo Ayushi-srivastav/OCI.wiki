@@ -132,6 +132,40 @@ and save **private & public key**
 
 ![image](https://github.com/user-attachments/assets/88465804-53f1-4585-bc83-8a410fdad6ca)
 
+Load existing private key file
+
+![image](https://github.com/user-attachments/assets/3fb936a0-35c8-4b79-996b-f41fd8511f05)
+
+select key file
+
+![image](https://github.com/user-attachments/assets/811b6bdc-2cc1-49a9-8d67-50aade04edcb)
+
+
+And save generated private key (PPK format)
+
+![image](https://github.com/user-attachments/assets/3d399e6c-8517-41b7-b630-c73f84f9715b)
+
+(h) Boot volume
+
+nothing to do
+
+
+![image](https://github.com/user-attachments/assets/8b02e6da-4b88-47cf-b633-afbbf140348e)
+
+(i) Live migration
+
+select **live migration**
+
+And click on **create **
+
+Now **Instance is created** 
+
+![image](https://github.com/user-attachments/assets/3cedb0ed-b594-439a-a45f-da6ba361cd27)
+
+
+
+
+
 
 
 
