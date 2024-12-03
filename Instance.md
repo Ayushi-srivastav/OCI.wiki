@@ -69,7 +69,7 @@ After that, select **change shape** to choose compatible shape for the particula
 
 under Browse all shapes
 
- select **Instance type**
+ select **Instance type**,
   **shape series**
   & **shape name** 
 
@@ -79,6 +79,8 @@ In shape name -
 
  select No. of OCPU &
  Amount of memory
+ 
+than click on **select shape** 
 
 ![image](https://github.com/user-attachments/assets/eee64046-fdfc-448c-9620-699894dd40ac)
 
@@ -88,13 +90,21 @@ Select the **edit** option located in right corner under the **Primary VNIC Info
 
 ![image](https://github.com/user-attachments/assets/60aea8df-4d65-4ff0-9b57-ce39e3a3587f)
 
+Select **compartment** in which existing **vcn** is present
+
 ![image](https://github.com/user-attachments/assets/335d4790-21c1-4721-a13b-ceee5a9d5115)
 
 
 ![image](https://github.com/user-attachments/assets/9b368528-33fd-4ca3-a715-f1d6fa02dff2)
 
 
+Select **compartment** in which existing **subnet** is present
+
+
 ![image](https://github.com/user-attachments/assets/7ace0ba0-1c43-477c-bf2c-e09ee1843f6d)
+
+
+select **public subnet**
 
 
 ![image](https://github.com/user-attachments/assets/ae42d1cc-1c05-48a4-b98f-5f03abfd0465)
