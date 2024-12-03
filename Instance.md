@@ -68,7 +68,8 @@ After that, select **change shape** to choose compatible shape for the particula
 
 ![image](https://github.com/user-attachments/assets/0fdb51be-c9a4-4c07-8358-0677a47015b5)
 
-under Browsw all shape
+under Browse all shapes
+
  select **Instance type**
   **shape series**
   & **shape name** 
@@ -76,12 +77,14 @@ under Browsw all shape
 ![image](https://github.com/user-attachments/assets/1e1cf8a5-e2e4-46f7-bc75-a9e494ccb75f)
 
 In shape name -
+
  select No. of OCPU &
  Amount of memory
 
 ![image](https://github.com/user-attachments/assets/eee64046-fdfc-448c-9620-699894dd40ac)
 
 (f) Primary VNIC Information
+
 
   
 
