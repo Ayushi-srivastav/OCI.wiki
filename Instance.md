@@ -115,7 +115,13 @@ select **public subnet**
 
 ![image](https://github.com/user-attachments/assets/4a4e4bca-0098-46b6-813a-7f8d6888b82d)
 
+(g) Add SSh keys
+   
+select option **generate a key pair for me**
+
 ![image](https://github.com/user-attachments/assets/bc8e0c5e-8b4b-43c4-9c67-7855e8d1b993)
+
+and save **private & public key**
 
 
 ![image](https://github.com/user-attachments/assets/8c2b0658-c00f-465b-b4e7-d8bc0bb3f773)
