@@ -126,8 +126,9 @@ and save **private & public key**
 
 ![image](https://github.com/user-attachments/assets/8c2b0658-c00f-465b-b4e7-d8bc0bb3f773)
 
-********__**"Both private and public keys are in PEM format. **__********
-********__**To log in to the instance, we need to convert them to PPK format."**__********
+**********"Both private and public keys are in PEM format. **********
+
+**********To log in to the instance, we need to convert them to PPK format using the **puttygen** application."**********
 
 ![image](https://github.com/user-attachments/assets/88465804-53f1-4585-bc83-8a410fdad6ca)
 
