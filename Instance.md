@@ -23,7 +23,7 @@ Than click on **create instance**
 
 (c) Placement of Instance
 
-Select the edit option located in right corner under the placement section.
+Select the **edit** option located in right corner under the **placement** section.
 
 ![image](https://github.com/user-attachments/assets/b5bc3349-23eb-4c66-a870-045a9f2f1255)
 
@@ -44,7 +44,7 @@ Select the edit option located in right corner under the placement section.
 
 (e) Image & Shape
 
-    Select the edit option located in right corner under the **Image & Shape** section.
+    Select the **edit** option located in right corner under the **Image & Shape** section.
 
 
 ![image](https://github.com/user-attachments/assets/0a9a0a8d-9903-4d36-b4de-64ffe6ffd09b)
@@ -84,6 +84,36 @@ In shape name -
 ![image](https://github.com/user-attachments/assets/eee64046-fdfc-448c-9620-699894dd40ac)
 
 (f) Primary VNIC Information
+
+Select the **edit** option located in right corner under the **Primary VNIC Information** section.
+
+![image](https://github.com/user-attachments/assets/60aea8df-4d65-4ff0-9b57-ce39e3a3587f)
+
+![image](https://github.com/user-attachments/assets/335d4790-21c1-4721-a13b-ceee5a9d5115)
+
+
+![image](https://github.com/user-attachments/assets/9b368528-33fd-4ca3-a715-f1d6fa02dff2)
+
+
+![image](https://github.com/user-attachments/assets/7ace0ba0-1c43-477c-bf2c-e09ee1843f6d)
+
+
+![image](https://github.com/user-attachments/assets/ae42d1cc-1c05-48a4-b98f-5f03abfd0465)
+
+
+![image](https://github.com/user-attachments/assets/32dfd953-3e46-408e-9826-58f96ffb6331)
+
+
+![image](https://github.com/user-attachments/assets/4a4e4bca-0098-46b6-813a-7f8d6888b82d)
+
+![image](https://github.com/user-attachments/assets/bc8e0c5e-8b4b-43c4-9c67-7855e8d1b993)
+
+
+![image](https://github.com/user-attachments/assets/8c2b0658-c00f-465b-b4e7-d8bc0bb3f773)
+
+
+
+
 
 
   
