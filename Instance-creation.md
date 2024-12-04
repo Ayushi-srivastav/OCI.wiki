@@ -158,7 +158,8 @@ And click on **create **
 
 Now **Instance is created** 
 
-![image](https://github.com/user-attachments/assets/3cedb0ed-b594-439a-a45f-da6ba361cd27)
+![image](https://github.com/user-attachments/assets/a8318046-fad3-4e35-83af-70ffbcbdd942)
+
 
 
 
