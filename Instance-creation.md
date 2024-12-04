@@ -130,8 +130,6 @@ and save **private & public key**
 
 **********To log in to the instance, we need to convert them to PPK format using the **puttygen** application."**********
 
-![image](https://github.com/user-attachments/assets/88465804-53f1-4585-bc83-8a410fdad6ca)
-
 Load existing private key file
 
 ![image](https://github.com/user-attachments/assets/3fb936a0-35c8-4b79-996b-f41fd8511f05)
