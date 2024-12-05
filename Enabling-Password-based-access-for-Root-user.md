@@ -26,9 +26,25 @@ as we are login first time, we will login from opc user
 
 ![image](https://github.com/user-attachments/assets/6606e73b-b1b7-4ccb-91e7-f50d193489a0)
 
-Switch to root user
+1) Switch to root user
+
+```Sudo su -root```
 
 ![image](https://github.com/user-attachments/assets/7fcd8b49-7a0b-4bbc-9ac0-fad7a844ce56)
+
+2) Now set password for root user
+
+![image](https://github.com/user-attachments/assets/9c2c832f-1c0f-40ec-b32a-25313d46044f)
+
+![image](https://github.com/user-attachments/assets/00f10c7b-b545-41de-a30a-29df664a8beb)
+
+![image](https://github.com/user-attachments/assets/624cdff0-e1e4-41e1-ad3b-1865cda14a9b)
+
+![image](https://github.com/user-attachments/assets/3881972d-0a26-49f0-bc81-f64669df54c9)
+
+![image](https://github.com/user-attachments/assets/c9a849c5-a742-4538-acc0-b5ee22abd4e4)
+
+
 
 
 
