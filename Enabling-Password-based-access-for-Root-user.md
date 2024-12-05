@@ -1,4 +1,4 @@
-# steps to enable password access
+# Steps to enable password access
 
 ## Open putty 
 
@@ -20,13 +20,13 @@ And click on **Open**
 
 Now Putty is open.
 
-## Switch from OPC user to Root user
+## Switch from opc user to root user
 
-as we are login first time, we will login from OPC user
+as we are login first time, we will login from opc user
 
 ![image](https://github.com/user-attachments/assets/6606e73b-b1b7-4ccb-91e7-f50d193489a0)
 
-Switch to Root user
+Switch to root user
 
 ![image](https://github.com/user-attachments/assets/7fcd8b49-7a0b-4bbc-9ac0-fad7a844ce56)
 
