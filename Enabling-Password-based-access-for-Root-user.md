@@ -47,7 +47,9 @@ and then write password.
 
 1) Go to the **ssh** service under **etc** directory
 
-```cd /etc/ssh```
+```
+cd /etc/ssh
+```
 
 and **list** all **files & directories** in ssh
 
