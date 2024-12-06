@@ -57,7 +57,7 @@ and **list** all **files & directories** in ssh
 
 ```cp sshd_config sshd_config_bkp```
 
-*sshd_config_bkp - backup file name
+*sshd_config_bkp  (backup file name)
 
 and again list all files & directories to check backup file is created or not.
 
@@ -74,6 +74,7 @@ and again list all files & directories to check backup file is created or not.
 
 ![image](https://github.com/user-attachments/assets/95f76ed0-4bd6-48f6-a4c6-769eeb6b3111)
 
+
 4) Search for password authentication and change it to yes, using Insert Button.
 
 
@@ -86,9 +87,11 @@ And add “allowusers root” in the last of the file.
 ![image](https://github.com/user-attachments/assets/3881972d-0a26-49f0-bc81-f64669df54c9)
 
 
-To save the file  
- :wq!       (shift+: wq!) 
- enter
+To save the file 
+ 
+ ```:wq!```       (shift+: wq!)
+ 
+ ```enter```
 
 
 ![image](https://github.com/user-attachments/assets/c9a849c5-a742-4538-acc0-b5ee22abd4e4)
@@ -96,11 +99,15 @@ To save the file
 
 5) check difference between both files before restarting the server
 
+```diff sshd_config sshd_config_bkp```
+
 
 ![image](https://github.com/user-attachments/assets/7a59c129-b164-491c-a24c-992d573a0b5f)
 
 
 6) Now check the status of the server as well
+
+```systemctl status sshd```
 
 
 ![image](https://github.com/user-attachments/assets/cd4a2095-4260-4c34-877b-dc151ea21b90)
@@ -108,13 +115,18 @@ To save the file
 
 7) lastly Reboot/restart the server 
 
+```systemctl restart sshd```
+
 
 ![image](https://github.com/user-attachments/assets/a1ca413e-03d2-49f8-adc2-b7a6af61c3c5)
 
 
 8) Before logging out of the current session, keep it open and log in from a new session.
 
+
 ![image](https://github.com/user-attachments/assets/d6b62f37-19a6-4dad-82b7-bc5c9ce664a1)
+
+
 
 If the new session opens successfully, you can log out. If not, try to fix the error in the sshd file while in the current session.
 
