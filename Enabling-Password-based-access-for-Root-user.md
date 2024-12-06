@@ -42,7 +42,10 @@ and then write password.
 ![image](https://github.com/user-attachments/assets/9c2c832f-1c0f-40ec-b32a-25313d46044f)
 
 
-3) than go to the **ssh** service under **etc** directory
+## Enable password based login
+
+
+1) Go to the **ssh** service under **etc** directory
 
 ```cd /etc/ssh```
 
@@ -50,7 +53,7 @@ and **list** all **files & directories** in ssh
 
 ```ls -lrth```
 
-4) Now take **backup** of **sshd_config** file using copy command
+2) Now take **backup** of **sshd_config** file using copy command
 
 ```cp sshd_config sshd_config_bkp```
 
@@ -64,46 +67,52 @@ and again list all files & directories to check backup file is created or not.
 ![image](https://github.com/user-attachments/assets/d5eef06d-364a-41fa-beb1-1f021bc55bc7)
 
 
-5) After taking backup, we can view the sshd_config file and edit it
+3) After taking backup, we can view the sshd_config file and edit it
 
 ```vi sshd_config```
 
 
 ![image](https://github.com/user-attachments/assets/95f76ed0-4bd6-48f6-a4c6-769eeb6b3111)
 
-6) Search for password authentication and change it to yes, using Insert Button.
+4) Search for password authentication and change it to yes, using Insert Button.
 
 
 ![image](https://github.com/user-attachments/assets/624cdff0-e1e4-41e1-ad3b-1865cda14a9b)
+
 
 And add “allowusers root” in the last of the file.
 
 
 ![image](https://github.com/user-attachments/assets/3881972d-0a26-49f0-bc81-f64669df54c9)
 
+
 To save the file  
  :wq!       (shift+: wq!) 
  enter
 
+
 ![image](https://github.com/user-attachments/assets/c9a849c5-a742-4538-acc0-b5ee22abd4e4)
 
-7) check difference between both files before restarting the server
+
+5) check difference between both files before restarting the server
+
 
 ![image](https://github.com/user-attachments/assets/7a59c129-b164-491c-a24c-992d573a0b5f)
 
-8) Now check the status of the server as well
+
+6) Now check the status of the server as well
 
 
 ![image](https://github.com/user-attachments/assets/cd4a2095-4260-4c34-877b-dc151ea21b90)
 
 
-9) lastly Reboot/restart the server 
+7) lastly Reboot/restart the server 
 
 
 ![image](https://github.com/user-attachments/assets/a1ca413e-03d2-49f8-adc2-b7a6af61c3c5)
 
 
-10) Before logging out of the current session, keep it open and log in from a new session.
+8) Before logging out of the current session, keep it open and log in from a new session.
 
 ![image](https://github.com/user-attachments/assets/d6b62f37-19a6-4dad-82b7-bc5c9ce664a1)
 
