@@ -61,7 +61,11 @@ and again list all files & directories to check backup file is created or not.
 ```ls -lrth```
 
 
-![image](https://github.com/user-attachments/assets/00f10c7b-b545-41de-a30a-29df664a8beb)
+![image](https://github.com/user-attachments/assets/d5eef06d-364a-41fa-beb1-1f021bc55bc7)
+
+
+![image](https://github.com/user-attachments/assets/12d5b60c-690a-41a0-9268-bfe46072addc)
+
 
 
 
