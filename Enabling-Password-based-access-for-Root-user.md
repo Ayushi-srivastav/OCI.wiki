@@ -28,13 +28,17 @@ as we are login first time, we will login from opc user
 
 1) Switch to root user
 
-```Sudo su -root```
+```
+Sudo su -root
+```
 
 ![image](https://github.com/user-attachments/assets/7fcd8b49-7a0b-4bbc-9ac0-fad7a844ce56)
 
 2) Now set password for root user
 
-```passwd root```
+```
+passwd root
+```
 
 and then write password.
 
@@ -53,17 +57,23 @@ cd /etc/ssh
 
 and **list** all **files & directories** in ssh
 
-```ls -lrth```
+```
+ls -lrth
+```
 
 2) Now take **backup** of **sshd_config** file using copy command
 
-```cp sshd_config sshd_config_bkp```
+```
+cp sshd_config sshd_config_bkp
+```
 
 *sshd_config_bkp  (backup file name)
 
 and again list all files & directories to check backup file is created or not.
 
-```ls -lrth```
+```
+ls -lrth
+```
 
 
 ![image](https://github.com/user-attachments/assets/d5eef06d-364a-41fa-beb1-1f021bc55bc7)
@@ -71,7 +81,9 @@ and again list all files & directories to check backup file is created or not.
 
 3) After taking backup, we can view the sshd_config file and edit it
 
-```vi sshd_config```
+```
+vi sshd_config
+```
 
 
 ![image](https://github.com/user-attachments/assets/95f76ed0-4bd6-48f6-a4c6-769eeb6b3111)
@@ -91,9 +103,13 @@ And add “allowusers root” in the last of the file.
 
 To save the file 
  
- ```:wq!```       (shift+: wq!)
+ ```
+:wq!
+```       (shift+: wq!)
  
- ```enter```
+ ```
+enter
+```
 
 
 ![image](https://github.com/user-attachments/assets/c9a849c5-a742-4538-acc0-b5ee22abd4e4)
@@ -101,7 +117,9 @@ To save the file
 
 5) check difference between both files before restarting the server
 
-```diff sshd_config sshd_config_bkp```
+```
+diff sshd_config sshd_config_bkp
+```
 
 
 ![image](https://github.com/user-attachments/assets/7a59c129-b164-491c-a24c-992d573a0b5f)
@@ -109,7 +127,9 @@ To save the file
 
 6) Now check the status of the server as well
 
-```systemctl status sshd```
+```
+systemctl status sshd
+```
 
 
 ![image](https://github.com/user-attachments/assets/cd4a2095-4260-4c34-877b-dc151ea21b90)
@@ -117,7 +137,9 @@ To save the file
 
 7) lastly Reboot/restart the server 
 
-```systemctl restart sshd```
+```
+systemctl restart sshd
+```
 
 
 ![image](https://github.com/user-attachments/assets/a1ca413e-03d2-49f8-adc2-b7a6af61c3c5)
