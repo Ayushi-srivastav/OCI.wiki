@@ -12,7 +12,7 @@ Paste **Public IP** under **session** category
 
 ![image](https://github.com/user-attachments/assets/807a4e7d-4e1f-4f7c-ad37-d5611d53d1a5)
 
-3) Browse and select **private PPK** format key file under** Auth** category under** SSH**
+3) Browse and select **private PPK** format key file under **Auth** category under **SSH**
 
 ![image](https://github.com/user-attachments/assets/270bafa6-9350-4f9b-bebd-a650c8b300cc)
 
@@ -34,9 +34,36 @@ as we are login first time, we will login from opc user
 
 2) Now set password for root user
 
+```passwd root```
+
+and then write password.
+
+
 ![image](https://github.com/user-attachments/assets/9c2c832f-1c0f-40ec-b32a-25313d46044f)
 
+
+3) than go to the **ssh** service under **etc** directory
+
+```cd /etc/ssh```
+
+and **list** all **files & directories** in ssh
+
+```ls -lrth```
+
+4) Now take **backup** of **sshd_config** file using copy command
+
+```cp sshd_config sshd_config_bkp```
+
+*sshd_config_bkp - backup file name
+
+and again list all files & directories to check backup file is created or not.
+
+```ls -lrth```
+
+
 ![image](https://github.com/user-attachments/assets/00f10c7b-b545-41de-a30a-29df664a8beb)
+
+
 
 ![image](https://github.com/user-attachments/assets/624cdff0-e1e4-41e1-ad3b-1865cda14a9b)
 
