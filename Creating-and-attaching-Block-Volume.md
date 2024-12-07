@@ -286,17 +286,55 @@ mount –t ext4  /dev/mapper/vg_u01-lv_u01  /u01
 
 ![image](https://github.com/user-attachments/assets/12e68767-34da-4f1f-84da-2f1fd23faabb)
 
+Now we can see the logical volume is mounted.
+
+6. Mount this volume permanently in /etc/fstab or else after server reboot this volume will be removed.
+
+```
+vi /etc/fstab
+```
+
 
 ![image](https://github.com/user-attachments/assets/466c8484-c0d3-44ae-a4bf-3ff23fc01e58)
+
+add in last line of fstab file “/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2”
+
+
+```
+/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2
+```
+and
+
+```
+:wq!
+```
 
 
 ![image](https://github.com/user-attachments/assets/7abadfb7-304a-4a15-8c9d-3784dea8b1e2)
 
+run mount –a command
+
+```
+mount -a
+```
+
 
 ![image](https://github.com/user-attachments/assets/14e9c0d3-9543-4c1f-a0c5-0e6b29614b37)
 
+```
+df -h
+```
+
 
 ![image](https://github.com/user-attachments/assets/5a66d8b0-3ea7-4d21-a70d-6cb02303b672)
+
+
+in last,
+reboot the server and again run df -h and check
+
+```
+df -h
+```
 
 
 
