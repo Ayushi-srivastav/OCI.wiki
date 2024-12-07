@@ -18,11 +18,11 @@ Click on the Burger Menu in left side, select **storage** than go to the **Block
 
 3. **Fill all the required fields** to create Block volume
 
-(a) Enter **Block Volume name**
+ (a) Enter **Block Volume name**
 
-(b) Select **compartment**
+ (b) Select **compartment**
 
-(c) select Availability domain (AD must be same as instance) 
+ (c) select Availability domain (AD must be same as instance) 
 
 
 ![image](https://github.com/user-attachments/assets/38659b18-6db5-4011-b0b7-7b3244fc4850)
