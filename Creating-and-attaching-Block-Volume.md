@@ -81,7 +81,9 @@ Now, Block volume is created
 
 ![image](https://github.com/user-attachments/assets/fae06fdd-c9de-4034-97d6-3fc3caf2d5e0)
 
-# Step 3 : Attaching a Block Volume to an Instance Using PuTTY
+
+## Step 3 : Attaching a Block Volume to an Instance Using PuTTY
+
 
 ![image](https://github.com/user-attachments/assets/5557eb44-4016-498e-9a5e-ef9090752b81)
 
