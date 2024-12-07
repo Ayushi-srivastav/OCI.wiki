@@ -34,7 +34,7 @@ Click on the Burger Menu in left side, select **storage** than go to the **Block
 ![image](https://github.com/user-attachments/assets/ab338efc-dafd-4031-9daa-9ca8c51c149f)
 
     
-(e) choose backup policy
+     (e) choose **backup policy**
 
 
 ![image](https://github.com/user-attachments/assets/ff31df55-eebd-4676-968d-9fecdf0294af)
