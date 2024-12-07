@@ -56,7 +56,7 @@ Now, Block volume is created
 ![image](https://github.com/user-attachments/assets/42d62cfd-8109-4660-adc0-b475fa4640c8)
 
 
-##  Step 2 : Attach Block volumes to instance in OCI
+#  Step 2 : Attach Block volumes in OCI
 
 
 
@@ -88,7 +88,7 @@ Now, Block volume is created
 
 
 
-## Step 3 : Attaching a Block Volume to an Instance Using PuTTY
+# Step 3 : Attach Block Volume via PuTTY
 
 1. Run lsblk command to check the existing volumes in the server
 
@@ -148,7 +148,7 @@ It is still not showing so now we have to mount this volume to be ready to be us
 
 
 
-## Step 4 : Mounting Block Volumes for Immediate Use
+# Step 4 : Mounting Block Volumes for Immediate Use
 
 1. Create a new partition
 
