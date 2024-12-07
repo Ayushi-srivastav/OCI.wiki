@@ -148,7 +148,19 @@ It is still not showing so now we have to mount this volume to be ready to be us
 
 
 
-## Step 3 : Mounting Block Volumes for Immediate Use
+## Step 4 : Mounting Block Volumes for Immediate Use
+
+1. Create a new partition
+
+
+(a) Format the Disk
+  
+  Run fdisk /dev/sdb command , and type m for help
+
+```
+fdisk /dev/sdb
+```
+
 
 
 
