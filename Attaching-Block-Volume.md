@@ -1,3 +1,6 @@
+#Click on the Burger Menu in left side, select storage than go to the Block volumes
+
+
 ![image](https://github.com/user-attachments/assets/5e9e194e-c85e-45a0-a924-af52c18171b0)
 
 
