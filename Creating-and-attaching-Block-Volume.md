@@ -22,7 +22,9 @@ Click on the Burger Menu in left side, select **storage** than go to the **Block
 
       (b) Select **compartment**
 
-      (c) select Availability domain (AD must be same as instance) 
+      (c) select **Availability domain** (AD must be same as instance) 
+ 
+      (d) enter **volume size**
 
 
 ![image](https://github.com/user-attachments/assets/38659b18-6db5-4011-b0b7-7b3244fc4850)
@@ -30,6 +32,8 @@ Click on the Burger Menu in left side, select **storage** than go to the **Block
 
 
 ![image](https://github.com/user-attachments/assets/ab338efc-dafd-4031-9daa-9ca8c51c149f)
+
+
 
 
 ![image](https://github.com/user-attachments/assets/ff31df55-eebd-4676-968d-9fecdf0294af)
