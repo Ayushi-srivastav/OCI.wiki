@@ -23,7 +23,9 @@ Click on **create Block Volume**
 
 ![image](https://github.com/user-attachments/assets/38659b18-6db5-4011-b0b7-7b3244fc4850)
 
+(a) Enter **Block Volume name**
 
+(b) Select **compartment**
 
 
 ![image](https://github.com/user-attachments/assets/ab338efc-dafd-4031-9daa-9ca8c51c149f)
