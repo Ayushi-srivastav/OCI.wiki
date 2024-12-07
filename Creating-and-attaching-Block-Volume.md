@@ -1,4 +1,4 @@
-# 1) Creating Block volumes in OCI
+# 1) Steps to Create Block volumes in OCI
 
 
 ## Steps to Create
