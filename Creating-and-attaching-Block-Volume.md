@@ -1,7 +1,7 @@
 # Step 1 : Create Block volumes in OCI
 
 
-Browse the Block Volume
+1. Browse the Block Volume
 
 
 Click on the Burger Menu in left side, select **storage** than go to the **Block volumes**
@@ -10,13 +10,13 @@ Click on the Burger Menu in left side, select **storage** than go to the **Block
 ![image](https://github.com/user-attachments/assets/5e9e194e-c85e-45a0-a924-af52c18171b0)
 
 
-Click on **create Block Volume**
+2. Click on **create Block Volume**
 
 
 ![image](https://github.com/user-attachments/assets/89b180c3-3b1c-448c-8e96-04db921f8813)
 
 
-**Fill all the required fields** to create Block volume
+3. **Fill all the required fields** to create Block volume
 
 (a) Enter **Block Volume name**
 
