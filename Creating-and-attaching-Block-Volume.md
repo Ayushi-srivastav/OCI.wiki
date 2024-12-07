@@ -18,13 +18,13 @@ Click on the Burger Menu in left side, select **storage** than go to the **Block
 
 3. **Fill all the required fields** to create Block volume
 
-      (a) Enter **Block Volume name**
+    (a) Enter **Block Volume name**
 
-      (b) Select **compartment**
+    (b) Select **compartment**
 
-      (c) select **Availability domain** (AD must be same as instance) 
+    (c) select **Availability domain** (AD must be same as instance) 
  
-      (d) enter **volume size**
+    (d) enter **volume size**
 
 
 ![image](https://github.com/user-attachments/assets/38659b18-6db5-4011-b0b7-7b3244fc4850)
@@ -39,8 +39,17 @@ Click on the Burger Menu in left side, select **storage** than go to the **Block
 
 ![image](https://github.com/user-attachments/assets/ff31df55-eebd-4676-968d-9fecdf0294af)
 
+(f) select **cross region replication**
+
+(g) select **volume encryption**
+
+and click on **create block volume**
+
 
 ![image](https://github.com/user-attachments/assets/99bbb178-8542-4170-aebf-97b6ccee5ba3)
+
+
+Now, Block volume is created
 
 
 ![image](https://github.com/user-attachments/assets/42d62cfd-8109-4660-adc0-b475fa4640c8)
