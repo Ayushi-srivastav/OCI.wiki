@@ -25,7 +25,7 @@ than click on start VCN wizard
 ![image](https://github.com/user-attachments/assets/2ef62248-db79-46ad-8f47-c53fb676ac98)
  
 
-## Step 4 Fill the required fields
+## Step 4 : Fill the required fields
  Configuration page will open
 **Enter all the Details related to create VCN**
 
