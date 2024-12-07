@@ -1,7 +1,8 @@
 # Step 1 : Create Block volumes in OCI
 
 
-### Browse the Block Volume
+## (A) Browse the Block Volume
+
 
 Click on the Burger Menu in left side, select **storage** than go to the **Block volumes**
 
