@@ -55,7 +55,8 @@ Now, Block volume is created
 ![image](https://github.com/user-attachments/assets/42d62cfd-8109-4660-adc0-b475fa4640c8)
 
 
-# Step 2 : Attach Block volumes to instance in OCI
+##  Step 2 : Attach Block volumes to instance in OCI
+
 
 1. Scroll down on the created block volume page. On the right side, you'll see an option for **attached instances**.
 
@@ -80,7 +81,7 @@ Now, Block volume is created
 
 ![image](https://github.com/user-attachments/assets/fae06fdd-c9de-4034-97d6-3fc3caf2d5e0)
 
-
+# Step 3 : Attaching a Block Volume to an Instance Using PuTTY
 
 ![image](https://github.com/user-attachments/assets/5557eb44-4016-498e-9a5e-ef9090752b81)
 
