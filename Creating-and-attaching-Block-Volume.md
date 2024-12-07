@@ -1,9 +1,6 @@
 # 1) Steps to Create Block volumes in OCI
 
 
-## Steps to Create
-
-
 ### Step 1 : Browse the Block Volume
 
 Click on the Burger Menu in left side, select **storage** than go to the **Block volumes**
