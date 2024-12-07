@@ -65,12 +65,14 @@ Now, Block volume is created
 
 ![image](https://github.com/user-attachments/assets/0de0235f-e803-4fd6-992b-10847aff7b49)
 
+
 2. Select **Attachment type** &
   
    **access type**
 
 
 ![image](https://github.com/user-attachments/assets/57e85c8e-f4a0-4a27-abff-79b86a76fb0c)
+
 
 3. Select the **instance** within the specific **compartment**
 
@@ -82,7 +84,9 @@ Now, Block volume is created
 ![image](https://github.com/user-attachments/assets/fae06fdd-c9de-4034-97d6-3fc3caf2d5e0)
 
 
+
 ## Step 3 : Attaching a Block Volume to an Instance Using PuTTY
+
 
 
 ![image](https://github.com/user-attachments/assets/5557eb44-4016-498e-9a5e-ef9090752b81)
