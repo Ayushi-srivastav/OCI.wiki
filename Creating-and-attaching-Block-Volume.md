@@ -18,7 +18,7 @@ Click on **create Block Volume**
 ![image](https://github.com/user-attachments/assets/89b180c3-3b1c-448c-8e96-04db921f8813)
 
 
-Fill all the required fields to create Block volume
+**Fill all the required fields** to create Block volume
 
 
 ![image](https://github.com/user-attachments/assets/38659b18-6db5-4011-b0b7-7b3244fc4850)
