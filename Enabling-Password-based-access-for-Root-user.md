@@ -1,6 +1,6 @@
 # Steps to enable password access
 
-## Step1: Open putty 
+## Step 1 : Open putty 
 
 1) Open Putty App
 
@@ -20,7 +20,7 @@ And click on **Open**
 
 Now Putty is open.
 
-## Step 2 Switch from opc user to root user
+## Step 2 : Switch from opc user to root user
 
 as we are login first time, we will login from opc user
 
@@ -46,7 +46,7 @@ and then write password.
 ![image](https://github.com/user-attachments/assets/9c2c832f-1c0f-40ec-b32a-25313d46044f)
 
 
-## Step 3 Enable password based login
+## Step 3 : Enable password based login
 
 
 1) Go to the **ssh** service under **etc** directory
