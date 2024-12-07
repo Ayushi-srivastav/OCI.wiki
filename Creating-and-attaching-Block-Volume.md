@@ -1,6 +1,7 @@
 # Step 1 : Create Block volumes in OCI
 
 
+
 1. Browse the Block Volume
 
 
@@ -58,6 +59,8 @@ Now, Block volume is created
 ##  Step 2 : Attach Block volumes to instance in OCI
 
 
+
+
 1. Scroll down on the created block volume page. On the right side, you'll see an option for **attached instances**.
 
    Click on that, then click on **Attach to Instance**
@@ -87,24 +90,66 @@ Now, Block volume is created
 
 ## Step 3 : Attaching a Block Volume to an Instance Using PuTTY
 
+1. Run lsblk command to check the existing volumes in the server
 
+
+```
+lsblk
+```
 
 ![image](https://github.com/user-attachments/assets/5557eb44-4016-498e-9a5e-ef9090752b81)
+
+2. To attach new volume,open that particular attached BV in OCI 
+
+Go to three dots 
+
+select iSCSI commands & information
 
 
 ![image](https://github.com/user-attachments/assets/8e23b6ee-554b-414e-b095-249e1f2fc9e7)
 
+Copy the connect command
+
 
 ![image](https://github.com/user-attachments/assets/a8a629bb-c656-49eb-b547-851a0994f627)
+
+Run these commands in the server
 
 
 ![image](https://github.com/user-attachments/assets/8a439484-5cbb-4b06-ad4e-dfdc108a7cc9)
 
+After this 
+
+again Run lsblk command to check whether new volume is created or not
+
+
+```
+lsblk
+```
+
+
+we can check , one new volume is created
+
+
 
 ![image](https://github.com/user-attachments/assets/7d1cb929-3759-4355-b271-ca4991f5d84c)
 
+We can run df –h command to check if this volume is showing or not
+
+```
+df -h
+```
+
 
 ![image](https://github.com/user-attachments/assets/1d052d94-cdb5-460c-88c0-f0ec30ff7da6)
+
+
+It is still not showing so now we have to mount this volume to be ready to be used.
+
+
+
+## Step 3 : Mounting Block Volumes for Immediate Use
+
 
 
 ![image](https://github.com/user-attachments/assets/e2021363-985c-412a-904d-c154efb89b7e)
