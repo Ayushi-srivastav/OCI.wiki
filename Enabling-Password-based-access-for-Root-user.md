@@ -1,6 +1,6 @@
 # Steps to enable password access
 
-## Step 1 Open putty 
+## Step1: Open putty 
 
 1) Open Putty App
 
