@@ -88,7 +88,7 @@ Now, Block volume is created
 
 
 
-# Step 3 : Attach Block Volume via PuTTY
+# Step 3 : Attach Block Volume via Putty
 
 1. Run lsblk command to check the existing volumes in the server
 
@@ -153,7 +153,7 @@ It is still not showing so now we have to mount this volume to be ready to be us
 1. Create a new partition
 
 
-(a) Format the Disk
+ Format the Disk
   
   Run fdisk /dev/sdb command , and type m for help
 
@@ -170,22 +170,61 @@ fdisk /dev/sdb
 ![image](https://github.com/user-attachments/assets/728344b6-9842-4274-8c93-32d6f4d8be42)
 
 
+Type “n” to create a new partition
+
+select default
+and type "w"
+
+
 ![image](https://github.com/user-attachments/assets/0a6729b4-47e3-41a0-9014-db551478475e)
 
 
 ![image](https://github.com/user-attachments/assets/81baac39-2d71-4364-bbbc-d7db23b541d3)
 
+2. Create a Physical Volume
+
+
+```
+pvcreate /dev/sdb1
+```
+
 
 ![image](https://github.com/user-attachments/assets/71d373fc-e1c9-4e18-8c83-c4724bf229c9)
+
+To display the physical volume created,
+
+
+```
+pvdisplay /dev/sdb1
+```
 
 
 ![image](https://github.com/user-attachments/assets/5097231c-b41a-45a4-9fc0-ec6c07e1ef95)
 
+3. Create a Volume Group
+
+```
+vgcreate vg_u01 /dev/sdb1
+```
+
+
 
 ![image](https://github.com/user-attachments/assets/5b9f756f-bdb4-40f6-9502-9a48964001e9)
 
+Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent
+
+```
+vgdisplay vg_u01
+```
+
 
 ![image](https://github.com/user-attachments/assets/244a08f1-be3a-4cc9-aed6-1972a91164a8)
+
+4. Create a logical volume and map it to our volume group
+
+```
+lvcreate -l 12799 -n lv_u01 vg_u01
+```
 
 
 ![image](https://github.com/user-attachments/assets/2d4ddf42-6865-4377-9746-0b5eb59c40e3)
@@ -193,13 +232,47 @@ fdisk /dev/sdb
 
 The number 12799 represents the extent size in the volume group vg_u01. Each extent is typically 4MB, so this would create a logical volume of approximately 51.2GB (12799 extents * 4MB per extent).
 
+to check the size of created lv
+run lsblk 
+
+```
+lsblk
+```
+
+
 ![image](https://github.com/user-attachments/assets/d33dc894-92db-4773-8597-244dea83aa51)
+
+```
+ls -l /dev/mapper/vg_u01-lv_u01
+```
 
 
 ![image](https://github.com/user-attachments/assets/f1120981-e605-4d10-83eb-d606068ad3ba)
 
+Logical volume is created inside our volume group.
+
+
+5. Format this logical volume using a file system
+
+```
+mkfs.ext4 /dev/mapper/vg_u01-lv_u01
+```
+
 
 ![image](https://github.com/user-attachments/assets/5d33784c-4537-4233-a57d-7caa9ad691dd)
+
+
+Create a Directory and mount the logical volume
+“mkdir /u01”
+“mount –t ext4  /dev/mapper/vg_u01-lv_u01  /u01
+
+```
+mkdir /u01
+```
+
+```
+mount –t ext4  /dev/mapper/vg_u01-lv_u01  /u01
+```
 
 
 ![image](https://github.com/user-attachments/assets/0cf0cf3d-ddc3-4a7b-a648-ea1bfc0b9bb4)
