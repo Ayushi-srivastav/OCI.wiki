@@ -1,10 +1,10 @@
-## Introduction
+## * Introduction
 This document provides an overview and explanation of a bash script designed to check disk usage on a system. The script filters and displays the mount points where the disk utilization is greater than 85%.
 
-## Purpose
+## *  Purpose
 The purpose of this script is to help system administrators monitor disk usage and identify mount points that are heavily utilized. This can be useful for proactive maintenance and avoiding potential disk space issues.
 
-## How It Works
+## * How It Works
 The script uses the `df -h` command to get the disk usage information in a human-readable format. It then uses `awk` to filter out the lines where the utilization percentage is greater than 85% and prints those lines in red color for better visibility.
 
 ### Detailed Explanation
@@ -25,13 +25,13 @@ The script uses the `df -h` command to get the disk usage information in a human
    - `> 85` checks if the value is greater than 85.
    - `{print "\033[31m" $0 "\033[0m\n"}` prints the entire line in red color if the condition is true and adds a blank line after each result.
 
-## Usage
+## * Usage
 To use this script, save it to a file (e.g., `check_disk_usage.sh`) and run it using the following command:
 ```shell
 bash check_disk_usage.sh
 ```
 
-## Script
+## *  Script
 
 ```
 #!/bin/bash
