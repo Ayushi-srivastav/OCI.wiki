@@ -7,7 +7,7 @@ The purpose of this script is to help system administrators monitor disk usage a
 ## * How It Works
 The script uses the `df -h` command to get the disk usage information in a human-readable format. It then uses `awk` to filter out the lines where the utilization percentage is greater than 85% and prints those lines in red color for better visibility.
 
-### Detailed Explanation
+### >  Detailed Explanation
 1. **Shebang Line**: `#!/bin/bash`
    - This line indicates that the script should be run using the Bash shell.
 
