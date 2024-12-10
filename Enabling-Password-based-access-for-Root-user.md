@@ -117,29 +117,45 @@ enter
 
 5) check **difference** between both files before restarting the server
 
+
 ```
 diff sshd_config sshd_config_bkp
 ```
 
 
-![image](https://github.com/user-attachments/assets/7a59c129-b164-491c-a24c-992d573a0b5f)
+
+
+![image](https://github.com/user-attachments/assets/e9aea500-4562-44b9-9ae2-cc14551ae975)
+
+
 
 
 6) Now **check the status** of the server as well
+
+
 
 ```
 systemctl status sshd
 ```
 
 
+
+
+
 ![image](https://github.com/user-attachments/assets/cd4a2095-4260-4c34-877b-dc151ea21b90)
+
 
 
 7) lastly **Reboot** the server 
 
+
+
+
+
 ```
 systemctl reboot sshd
 ```
+
 
 
 
@@ -151,7 +167,9 @@ systemctl reboot sshd
 8) Before logging out of the current session, keep it open and **log in** from a **new session**.
 
 
+
 ![image](https://github.com/user-attachments/assets/d6b62f37-19a6-4dad-82b7-bc5c9ce664a1)
+
 
 
 
