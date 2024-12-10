@@ -135,10 +135,10 @@ systemctl status sshd
 ![image](https://github.com/user-attachments/assets/cd4a2095-4260-4c34-877b-dc151ea21b90)
 
 
-7) lastly Reboot/**restart** the server 
+7) lastly **Reboot** the server 
 
 ```
-systemctl restart sshd
+systemctl reboot sshd
 ```
 
 
