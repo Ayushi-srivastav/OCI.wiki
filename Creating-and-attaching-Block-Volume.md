@@ -116,7 +116,7 @@ Copy the connect command
 Run these commands in the server
 
 
-![image](https://github.com/user-attachments/assets/8a439484-5cbb-4b06-ad4e-dfdc108a7cc9)
+![image](https://github.com/user-attachments/assets/27fbde1c-e1e1-49e3-81c9-eb1e8524ed25)
 
 After this 
 
