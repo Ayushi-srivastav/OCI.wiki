@@ -105,14 +105,18 @@ To **save the file**
  
  ```
 :wq!
-```       (shift+: wq!)
+```    
+
+   (shift+: wq!)
  
+
  ```
 enter
 ```
 
 
-![image](https://github.com/user-attachments/assets/c9a849c5-a742-4538-acc0-b5ee22abd4e4)
+![image](https://github.com/user-attachments/assets/db880e57-66f7-4c0d-aa5a-207418c68a53)
+
 
 
 5) check **difference** between both files before restarting the server
