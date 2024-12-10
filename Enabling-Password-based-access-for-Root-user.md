@@ -142,7 +142,10 @@ systemctl reboot sshd
 ```
 
 
+
 ![image](https://github.com/user-attachments/assets/a1ca413e-03d2-49f8-adc2-b7a6af61c3c5)
+
+
 
 
 8) Before logging out of the current session, keep it open and **log in** from a **new session**.
