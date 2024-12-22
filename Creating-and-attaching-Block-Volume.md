@@ -271,7 +271,7 @@ mkdir /u01
 ```
 
 ```
-mount –t ext4  /dev/mapper/vg_u01-lv_u01  /u01
+mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
 ```
 
 
