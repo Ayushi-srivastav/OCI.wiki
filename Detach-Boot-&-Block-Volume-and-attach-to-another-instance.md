@@ -3,9 +3,9 @@
 Before detaching the Block volume, 
 Please use the steps below to confirm the block volume data on the new instance.
 
-1)Add a test file in the mounted folder /u01
+1) Add a test file in the mounted folder /u01
 
-2)Display the total size of the current directory in a human-readable format
+2) Display the total size of the current directory in a human-readable format
  ```
 du -sh /u01
 ```
