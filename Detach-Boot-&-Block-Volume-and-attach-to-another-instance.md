@@ -1,4 +1,4 @@
-# Detach Block volume
+# Detach Block volume from instance
 
 ![image](https://github.com/user-attachments/assets/21df95cb-7ae4-47da-9249-89e4f2b0a9c4)
 
