@@ -1,5 +1,8 @@
 # Detach Block volume from instance
 
+Before detaching the Block volume, 
+Please use the steps below to confirm the block volume data on the new instance.
+
 ![image](https://github.com/user-attachments/assets/21df95cb-7ae4-47da-9249-89e4f2b0a9c4)
 
 ![image](https://github.com/user-attachments/assets/a3669f8b-2f89-42ec-b9d7-e0f1143b0496)
