@@ -152,6 +152,7 @@ so, Block volume is detached now.
 ![image](https://github.com/user-attachments/assets/9074878c-c1e0-4a4c-bc39-89e448e06511)
 
 
+# Step 3 : Create New Instance
 
 ![image](https://github.com/user-attachments/assets/8f7a48a0-88c4-485b-a72e-62aff8f6fa15)
 
