@@ -25,6 +25,9 @@ df -h
 
 ![image](https://github.com/user-attachments/assets/a3669f8b-2f89-42ec-b9d7-e0f1143b0496)
 
+
+Now unmount block volume that are attached to compute instances
+
 ![image](https://github.com/user-attachments/assets/308d4903-625a-49a2-afb6-1b69ce7f7fa4)
 
 ![image](https://github.com/user-attachments/assets/96835f4d-514f-42d0-b884-8a39eb57f2a0)
