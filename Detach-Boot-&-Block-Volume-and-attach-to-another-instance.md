@@ -124,7 +124,15 @@ Finally we will detach block volume in OCI
 Before proceeding, ensure all the steps listed below are completed. 
 
 
+and run detach command
+
+
+
 ![image](https://github.com/user-attachments/assets/e542a00f-b59e-4913-88f3-bedb6efa943b)
+
+
+so, Block volume is detached now.
+
 
 ![image](https://github.com/user-attachments/assets/031d6e98-c697-4246-8cbf-daf21ccdd842)
 
