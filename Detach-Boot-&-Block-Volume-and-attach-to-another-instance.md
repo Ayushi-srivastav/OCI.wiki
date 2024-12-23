@@ -102,16 +102,27 @@ Before detaching the volume in OCI, we'll remove the last line from the fstab fi
 ![image](https://github.com/user-attachments/assets/8c3b8ee1-47f4-439f-bb1b-ef1efd7f88af)
 
 
-Save & exit
 
 
 ![image](https://github.com/user-attachments/assets/9503bd35-d870-4a75-8e82-4513f8a82125)
 
+Save & exit
+```
+:wq!
+```
 
 
 ![image](https://github.com/user-attachments/assets/5d3c675b-8b8b-4173-a811-3a15dbc29a22)
 
+
+Finally we will detach block volume in OCI
+
+
 ![image](https://github.com/user-attachments/assets/625e6438-badf-4dbc-8a70-afdc07de7c4e)
+
+
+Before proceeding, ensure all the steps listed below are completed. 
+
 
 ![image](https://github.com/user-attachments/assets/e542a00f-b59e-4913-88f3-bedb6efa943b)
 
