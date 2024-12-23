@@ -1,4 +1,6 @@
-# Step 1. Detach Block volume from instance
+# Steps to Detach Block volume from an instance and attach to another instance
+
+## Step 1 : Detach Block Volume
 
 Before detaching the Block volume, 
 Please use the steps below to confirm the block volume data on the new instance.
