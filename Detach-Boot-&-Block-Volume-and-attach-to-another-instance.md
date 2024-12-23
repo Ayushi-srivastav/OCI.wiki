@@ -93,10 +93,21 @@ and again run lsblk command to check
 ![image](https://github.com/user-attachments/assets/bf67ec9a-947b-45a6-9870-e0306a0a2055)
 
 
+so, now block volume is not showing.
+
+Before detaching the volume in OCI, we'll remove the last line from the fstab file that was added during mounting.
+
+
 
 ![image](https://github.com/user-attachments/assets/8c3b8ee1-47f4-439f-bb1b-ef1efd7f88af)
 
+
+Save & exit
+
+
 ![image](https://github.com/user-attachments/assets/9503bd35-d870-4a75-8e82-4513f8a82125)
+
+
 
 ![image](https://github.com/user-attachments/assets/5d3c675b-8b8b-4173-a811-3a15dbc29a22)
 
