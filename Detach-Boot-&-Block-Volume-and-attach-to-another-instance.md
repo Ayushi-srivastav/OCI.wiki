@@ -1,4 +1,4 @@
-# Steps to Detach Block volume from an instance and attach to another instance
+# Steps to Detach and Attach Block Volumes
 
 ## Step 1 : Detach Block Volume
 
