@@ -56,11 +56,13 @@ df -h
 ![image](https://github.com/user-attachments/assets/eaf71cc3-ef9f-43b9-b146-9c85c0d84cf7)
 
 
+![image](https://github.com/user-attachments/assets/d4e8761a-5624-4e7e-813f-9242c2e1a46e)
+
+
 Since the mounted folder is not visible, 
 but the volume is still present, 
 we will execute the iSCSI detach command in PuTTY
 
-![image](https://github.com/user-attachments/assets/d4e8761a-5624-4e7e-813f-9242c2e1a46e)
 
 ![image](https://github.com/user-attachments/assets/34afe933-8b55-49f9-a6d1-73dcaf18c42c)
 
