@@ -61,23 +61,38 @@ df -h
 
 Since the mounted folder is not visible, 
 but the volume is still present, 
-we will execute the iSCSI detach command in PuTTY
+we will execute the iSCSI detach command in PuTTY.
+
+
+
+
 
 
 open that particular attached BV in OCI
-Go to three dots
+Go to three dots,
 
 select iSCSI commands & information
-and copy disconnect command
+and copy disconnect command.
 
 
 ![image](https://github.com/user-attachments/assets/34afe933-8b55-49f9-a6d1-73dcaf18c42c)
 
+
 ![image](https://github.com/user-attachments/assets/6f22cd1b-88ba-488f-aa08-2a09f7c6ccb9)
+
+
+Run the iSCSI detach command in putty
+
 
 ![image](https://github.com/user-attachments/assets/c2492bed-32cf-475d-8fdc-f42f27bce3b8)
 
+
+and again run lsblk command to check
+
+
 ![image](https://github.com/user-attachments/assets/bf67ec9a-947b-45a6-9870-e0306a0a2055)
+
+
 
 ![image](https://github.com/user-attachments/assets/8c3b8ee1-47f4-439f-bb1b-ef1efd7f88af)
 
