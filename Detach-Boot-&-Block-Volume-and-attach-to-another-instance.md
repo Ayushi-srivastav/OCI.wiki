@@ -64,6 +64,13 @@ but the volume is still present,
 we will execute the iSCSI detach command in PuTTY
 
 
+open that particular attached BV in OCI
+Go to three dots
+
+select iSCSI commands & information
+and copy detach command
+
+
 ![image](https://github.com/user-attachments/assets/34afe933-8b55-49f9-a6d1-73dcaf18c42c)
 
 ![image](https://github.com/user-attachments/assets/6f22cd1b-88ba-488f-aa08-2a09f7c6ccb9)
