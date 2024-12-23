@@ -68,7 +68,7 @@ open that particular attached BV in OCI
 Go to three dots
 
 select iSCSI commands & information
-and copy detach command
+and copy disconnect command
 
 
 ![image](https://github.com/user-attachments/assets/34afe933-8b55-49f9-a6d1-73dcaf18c42c)
