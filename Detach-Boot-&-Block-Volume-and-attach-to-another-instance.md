@@ -39,6 +39,18 @@ umount /u01
 
 ![image](https://github.com/user-attachments/assets/96835f4d-514f-42d0-b884-8a39eb57f2a0)
 
+
+Again run below commands to check volume unmounted or not?
+
+```
+lsblk
+```
+
+```
+df -h
+```
+
+
 ![image](https://github.com/user-attachments/assets/eaf71cc3-ef9f-43b9-b146-9c85c0d84cf7)
 
 ![image](https://github.com/user-attachments/assets/d4e8761a-5624-4e7e-813f-9242c2e1a46e)
