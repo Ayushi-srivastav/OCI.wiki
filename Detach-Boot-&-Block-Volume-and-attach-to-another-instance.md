@@ -134,6 +134,12 @@ so, Block volume is detached now.
 
 ![image](https://github.com/user-attachments/assets/031d6e98-c697-4246-8cbf-daf21ccdd842)
 
+
+
+# Step 2 : Detach Boot Volume
+
+
+
 ![image](https://github.com/user-attachments/assets/c7c07bd2-3626-4981-9f94-997f117e7f1c)
 
 ![image](https://github.com/user-attachments/assets/9074878c-c1e0-4a4c-bc39-89e448e06511)
