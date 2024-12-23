@@ -1,4 +1,4 @@
-# Detach Block volume from instance
+# Step 1. Detach Block volume from instance
 
 Before detaching the Block volume, 
 Please use the steps below to confirm the block volume data on the new instance.
