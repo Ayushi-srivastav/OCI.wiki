@@ -200,6 +200,10 @@ and after that just login to putty with OPC user and set the password login.
 
 ![image](https://github.com/user-attachments/assets/318114d4-2ac6-4bf6-88b6-fd278b1c0f38)
 
+# Step 5 : Attach existing Block Volume to new instance
+
+
+
 
 
 
