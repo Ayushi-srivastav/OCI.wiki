@@ -264,6 +264,9 @@ mkfs.ext4 /dev/mapper/vg_u01-lv_u01
 
 Create a Directory and mount the logical volume
 “mkdir /u01”
+
+and mount ext4 file system 
+
 “mount –t ext4 /dev/mapper/vg_u01-lv_u01 /u01
 
 ```
