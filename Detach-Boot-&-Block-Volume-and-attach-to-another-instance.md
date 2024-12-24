@@ -174,6 +174,10 @@ so, for this first we need to **stop** the instance
 
 ![image](https://github.com/user-attachments/assets/ca371325-5466-4024-aee6-db5e41ee2b0e)
 
+
+Once the instance is stopped, we'll click on the 'Replace Boot Volume' option and choose the boot volume from the specific compartment we want to swap with.
+
+
 ![image](https://github.com/user-attachments/assets/26027752-91a6-4c1f-beeb-7627f1abbdaf)
 
 ![image](https://github.com/user-attachments/assets/f7f2f50f-32ac-469f-86d7-9cdf57111ccc)
