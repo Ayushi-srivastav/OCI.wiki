@@ -122,7 +122,7 @@ Finally we will detach block volume in OCI
 Before proceeding, ensure all the steps listed below are completed. 
 
 
-and run detach command
+and click on **detach volume** .
 
 
 
