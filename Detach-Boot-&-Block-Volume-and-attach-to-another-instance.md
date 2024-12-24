@@ -175,14 +175,28 @@ so, for this first we need to **stop** the instance
 ![image](https://github.com/user-attachments/assets/ca371325-5466-4024-aee6-db5e41ee2b0e)
 
 
-Once the instance is stopped, we'll click on the 'Replace Boot Volume' option and choose the boot volume from the specific compartment we want to swap with.
+Once the instance is stopped, we'll click on the **Replace Boot Volume** option and **choose the boot volum**e from the specific **compartment** we want to **swap** with.
 
 
 ![image](https://github.com/user-attachments/assets/26027752-91a6-4c1f-beeb-7627f1abbdaf)
 
+
+
 ![image](https://github.com/user-attachments/assets/f7f2f50f-32ac-469f-86d7-9cdf57111ccc)
 
+
+so Now, we successfully replaced boot volume.
+
+
 ![image](https://github.com/user-attachments/assets/841130cf-8ef3-4886-8ba6-a0031807ac8a)
+
+
+
+But before starting the instance **Reboot** the instance and than click on **start** option
+
+and after that just login to putty with OPC user and set the password login.
+
+
 
 ![image](https://github.com/user-attachments/assets/318114d4-2ac6-4bf6-88b6-fd278b1c0f38)
 
