@@ -13,7 +13,7 @@ du -sh /u01
 
 ![image](https://github.com/user-attachments/assets/21df95cb-7ae4-47da-9249-89e4f2b0a9c4)
 
-Run below commands before unmounting block volume
+Run below **commands before unmounting** block volume
 ```
 lsblk
 ```
@@ -30,7 +30,7 @@ df -h
 ![image](https://github.com/user-attachments/assets/308d4903-625a-49a2-afb6-1b69ce7f7fa4)
 
 
-Now unmount block volume which is currently mounted at the /u01 directory
+Now **unmount block volume** which is currently mounted at the /u01 directory
 
 ```
 umount /u01
@@ -40,7 +40,7 @@ umount /u01
 ![image](https://github.com/user-attachments/assets/96835f4d-514f-42d0-b884-8a39eb57f2a0)
 
 
-Again run below commands to check volume unmounted or not?
+Again **run below commands** to check volume unmounted or not?
 
 ```
 lsblk
@@ -59,7 +59,7 @@ df -h
 
 Since the mounted folder is not visible, 
 but the volume is still present, 
-we will execute the iSCSI detach command in PuTTY.
+we will execute the **iSCSI detach command** in PuTTY.
 
 
 
@@ -70,7 +70,7 @@ open that particular attached BV in OCI
 Go to three dots,
 
 select iSCSI commands & information
-and copy disconnect command.
+and copy **disconnect** command.
 
 
 ![image](https://github.com/user-attachments/assets/34afe933-8b55-49f9-a6d1-73dcaf18c42c)
@@ -144,7 +144,7 @@ so, Block volume is detached now.
 # Step 2 : Detach Boot Volume
 
 
-(a) terminate the existing instance
+(a) Terminate the existing instance
 
 * without selecting option of delete the attached boot volume 
 
