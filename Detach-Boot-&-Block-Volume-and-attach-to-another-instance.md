@@ -156,9 +156,21 @@ so, Block volume is detached now.
 
 ![image](https://github.com/user-attachments/assets/8f7a48a0-88c4-485b-a72e-62aff8f6fa15)
 
+
+
 ![image](https://github.com/user-attachments/assets/5b0f6ff4-0373-4355-904b-cb163fa63dd2)
 
+
+# Step 4 : Replace Boot Volume
+
+"Now, we will **swap the new instance's boot volume** with the one we want to use."
+
+so, for this first we need to **stop** the instance
+
+
 ![image](https://github.com/user-attachments/assets/1243b9db-04ef-4a01-bb5e-ed4c7824aa59)
+
+
 
 ![image](https://github.com/user-attachments/assets/ca371325-5466-4024-aee6-db5e41ee2b0e)
 
