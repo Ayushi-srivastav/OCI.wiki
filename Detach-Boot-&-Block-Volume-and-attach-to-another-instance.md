@@ -30,7 +30,7 @@ df -h
 ![image](https://github.com/user-attachments/assets/308d4903-625a-49a2-afb6-1b69ce7f7fa4)
 
 
-Now unmount block volume that are attached to compute instances
+Now unmount block volume which is currently mounted at the /u01 directory
 
 ```
 umount /u01
