@@ -239,7 +239,41 @@ After this
 
 we can check , volume is showing but not mounted to any folder
 
+(9) for mounting the volume
 
+Create a Directory and mount the logical volume “mkdir /u01”
+
+and mount ext4 file system
+
+“mount –t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+
+```
+mkdir /u01
+```
+
+```
+mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+```
+
+![image](https://github.com/user-attachments/assets/3f93d66c-b1d8-40a5-8fff-4dc483295898)
+
+
+![image](https://github.com/user-attachments/assets/846418aa-0f42-444b-8d56-d33522e08f91)
+
+
+![image](https://github.com/user-attachments/assets/4466f874-9ac0-47e3-b5a9-00faf0ed220c)
+
+
+![image](https://github.com/user-attachments/assets/a20dae65-c0b5-40e6-b3c2-58b2e1292c36)
+
+
+![image](https://github.com/user-attachments/assets/dd9a87b1-cbaf-4c9a-ad5f-9402edb6d7a3)
+
+
+![image](https://github.com/user-attachments/assets/3242fcb1-c7c0-43d8-afbe-1128c5b19e80)
+
+
+![image](https://github.com/user-attachments/assets/edad2be0-569f-4c6b-9fac-3c5c29645b26)
 
 
 
