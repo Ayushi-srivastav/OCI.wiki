@@ -200,7 +200,44 @@ and after that just login to putty with OPC user and set the password login.
 
 ![image](https://github.com/user-attachments/assets/318114d4-2ac6-4bf6-88b6-fd278b1c0f38)
 
-# Step 5 : Attach existing Block Volume to new instance
+# Step 5 : Attach existing Block Volume to a new instance
+
+
+## Steps to attach existing Block Volume to a new instance
+
+(1) Browse the Block Volume
+Click on the Burger Menu in left side, select storage than go to the Block volumes
+
+(2) Click on Block Volume which we want to attach to new instance
+
+Scroll down on the created block volume page. On the right side, you'll see an option for attached instances.
+
+Click on that, then click on Attach to Instance
+
+(3) Select Attachment type &
+
+access type
+
+(4) Select the instance within the specific compartment
+
+where you want to attach the block volume
+
+Than, click on the attach
+
+(5) To attach volume, open that particular attached BV in OCI
+Go to three dots
+
+select iSCSI commands & information
+
+(6) Copy the connect command
+
+(7) Run these commands in the server
+
+After this
+
+(8) Run lsblk command to check whether volume is showing or not
+
+we can check , volume is showing but not mounted to any folder
 
 
 
