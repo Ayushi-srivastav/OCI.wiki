@@ -150,14 +150,14 @@ systemctl status sshd
 
 
 
-7) lastly **Reboot** the server 
+7) lastly **Restart** the server 
 
 
 
 
 
 ```
-systemctl reboot sshd
+systemctl restart sshd
 ```
 
 
