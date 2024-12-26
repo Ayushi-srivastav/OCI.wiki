@@ -176,14 +176,53 @@ cp sshd_configbkp sshd_config
 
 
 
-Now, there is no diiference b/w both files
+Now, there is no **diiference** b/w both files
 
 ```
 diff sshd_config sshd_configbkp
 ```
 
+Lastly
+**restart** the **sshd service**
+
+```
+systemctl restart sshd
+```
+
 
 ![image](https://github.com/user-attachments/assets/f400a709-450b-41c5-90a3-1abe83a52055)
+
+
+
+Now,
+switch to the console and **delete** the **created local connection**
+
+
+![image](https://github.com/user-attachments/assets/01193d18-515f-4e98-b2cf-bdff484c311e)
+
+
+![image](https://github.com/user-attachments/assets/264f1fa8-92ad-47e7-8be4-5c4f35423376)
+
+Then
+Force reboot the problematic instance (test_Instance)
+
+
+![image](https://github.com/user-attachments/assets/73e8780e-65e4-4274-bb85-3192deff3e38)
+
+
+and you can see in putty
+we are now out of local host of problematic instance and automatically switcthed to healthy instance
+
+![image](https://github.com/user-attachments/assets/6c6b469d-aa80-4451-8b24-98d9d2e55bd5)
+
+
+Finally,
+try to log in to problematic instance with OPC user and reset the passsword log in for the same
+
+![image](https://github.com/user-attachments/assets/5bb79d45-dc97-45e1-90d1-6202e6ff13a8)
+
+
+
 
 
 
