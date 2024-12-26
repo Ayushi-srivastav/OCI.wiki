@@ -109,6 +109,50 @@ And then immediately switch to putty and keep pressing esc (escape key) till we 
 ![image](https://github.com/user-attachments/assets/8870037c-9240-4a8d-a10f-92bcaa6dcdf0)
 
 
+ Use down arrow to reach to boot manager
+
+
+![image](https://github.com/user-attachments/assets/1d81e9d3-ad83-4a9e-8396-59dacd573e16)
+
+
+Press enter 
+
+
+![image](https://github.com/user-attachments/assets/7955aee4-4f47-4901-987b-b4b4c09a11d8)
+
+
+
+Press enter
+And then immidiately press esc
+
+
+![image](https://github.com/user-attachments/assets/3cdd1d4c-9d6b-4ad1-8526-efe0a5fd5a2e)
+
+
+Press e
+
+
+![image](https://github.com/user-attachments/assets/66e4e496-7ab7-411a-86db-775987e3953a)
+
+
+
+Use right arrow to reach end of line
+And press space bar and then add init=/bin/bash
+
+
+
+![image](https://github.com/user-attachments/assets/25cc1b33-d6a9-473e-8234-2c827b801d9b)
+
+
+Press ctrl+x
+
+![image](https://github.com/user-attachments/assets/a7e4b5ed-2a48-4a5e-97fa-3359c46fbc0c)
+
+
+
+
+
+
 
 
 
