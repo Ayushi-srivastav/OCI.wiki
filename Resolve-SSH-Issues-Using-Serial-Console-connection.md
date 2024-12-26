@@ -23,7 +23,23 @@ and from there, we will try to fix the login issue on the problematic instance (
 ![image](https://github.com/user-attachments/assets/b5c1c897-b210-49a9-804d-598bffe163a1)
 
 
+First, we will check if there is any key saved in the authorized keys in **.ssh** folder
+
+
 ![image](https://github.com/user-attachments/assets/0bec0561-68f6-43e1-88cb-6bd5da136974)
+
+
+If not, then we will **create public and private key** using command **ssh-keygen**
+
+```
+ssh-keygen
+```
+
+
+![image](https://github.com/user-attachments/assets/88fa7a5a-90d5-4459-a54e-f3b1b4003b12)
+
+
+
 
 
 
