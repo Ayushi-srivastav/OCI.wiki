@@ -68,6 +68,9 @@ select the **Paste Public Key** option and **paste the public key** that we **ge
 
 
 
+console connection is created and active
+
+
 
 ![image](https://github.com/user-attachments/assets/bf79b791-a473-46dd-abc0-12a781784eed)
 
