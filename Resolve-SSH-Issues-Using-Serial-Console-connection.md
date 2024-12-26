@@ -41,6 +41,26 @@ and now we can see , public & private key is created
 ![image](https://github.com/user-attachments/assets/88fa7a5a-90d5-4459-a54e-f3b1b4003b12)
 
 
+After that we will **copy the public key** using **cat** command
+
+
+![image](https://github.com/user-attachments/assets/c337fd62-460f-48ee-8848-54acbcb5110e)
+
+
+
+And then, open the **problematic instance** (Test_Instance) in the console. 
+
+Scroll down, select **Console Connection**, and then choose the **Create Local Connection** option
+
+
+
+![image](https://github.com/user-attachments/assets/4ad8eeae-7b7e-4adf-8470-b86da7693221)
+
+
+
+
+
+
 
 
 
