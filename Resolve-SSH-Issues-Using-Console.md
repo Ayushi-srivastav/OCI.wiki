@@ -1,4 +1,4 @@
-# Resolve SSH Issues Using Console
+# Resolve SSH Issues Using Serial Console connection
 
 Here are two ways to resolve the instance login issue : 
 
