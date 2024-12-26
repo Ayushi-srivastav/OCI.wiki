@@ -56,7 +56,17 @@ Scroll down, select **Console Connection**, and then choose the **Create Local C
 
 ![image](https://github.com/user-attachments/assets/4ad8eeae-7b7e-4adf-8470-b86da7693221)
 
+
+Now,
+
+select the **Paste Public Key** option and **paste the public key** that we **generated** in the **healthy instance** using the **ssh-keygen** command
+
+
+
+
 ![image](https://github.com/user-attachments/assets/e00b1d64-77f8-45f1-a943-8ba32fe1e0c3)
+
+
 
 
 ![image](https://github.com/user-attachments/assets/bf79b791-a473-46dd-abc0-12a781784eed)
