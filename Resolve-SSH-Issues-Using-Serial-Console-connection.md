@@ -68,14 +68,21 @@ select the **Paste Public Key** option and **paste the public key** that we **ge
 
 
 
-console connection is created and active
+console connection is created and **active**
 
 
 
 ![image](https://github.com/user-attachments/assets/bf79b791-a473-46dd-abc0-12a781784eed)
 
 
+
+click in **three dot** in **right corner of created console connection** and select **copy serial console connectuon for linux/mac**
+
+
+
 ![image](https://github.com/user-attachments/assets/919c1de7-9beb-4c7f-9d19-b2ca8ec04483)
+
+
 
 
 ![image](https://github.com/user-attachments/assets/86dddc05-b3e9-4975-94c7-805875d0beab)
