@@ -164,7 +164,27 @@ so, first we have to change the permission using /bin/mount -o remount, rw / com
 ```
 
 
+Then,
+run the **copy** command to overwrite the original file (sshd_config) with the backup file (sshd_configbkp)
+
+```
+cp sshd_configbkp sshd_config
+```
+
+
 ![image](https://github.com/user-attachments/assets/0685b12c-7652-48d5-9bf2-6e5c176c821c)
+
+
+
+Now, there is no diiference b/w both files
+
+```
+diff sshd_configbkp sshd_config
+```
+
+
+![image](https://github.com/user-attachments/assets/f400a709-450b-41c5-90a3-1abe83a52055)
+
 
 
 
