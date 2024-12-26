@@ -35,6 +35,8 @@ If not, then we will **create public and private key** using command **ssh-keyge
 ssh-keygen
 ```
 
+and now we can see , public & private key is created
+
 
 ![image](https://github.com/user-attachments/assets/88fa7a5a-90d5-4459-a54e-f3b1b4003b12)
 
