@@ -179,7 +179,7 @@ cp sshd_configbkp sshd_config
 Now, there is no diiference b/w both files
 
 ```
-diff sshd_configbkp sshd_config
+diff sshd_config sshd_configbkp
 ```
 
 
