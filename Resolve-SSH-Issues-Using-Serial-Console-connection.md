@@ -83,6 +83,9 @@ click in **three dot** in **right corner of created console connection** and sel
 ![image](https://github.com/user-attachments/assets/919c1de7-9beb-4c7f-9d19-b2ca8ec04483)
 
 
+And then run that command in putty 
+
+(Note - Before running this command, check run this command where public and private key created)
 
 
 ![image](https://github.com/user-attachments/assets/86dddc05-b3e9-4975-94c7-805875d0beab)
