@@ -129,7 +129,7 @@ And then **immediately press esc**
 ![image](https://github.com/user-attachments/assets/3cdd1d4c-9d6b-4ad1-8526-efe0a5fd5a2e)
 
 
-Press ** e**
+Press **e**
 
 
 ![image](https://github.com/user-attachments/assets/66e4e496-7ab7-411a-86db-775987e3953a)
