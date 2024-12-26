@@ -16,4 +16,15 @@ We're currently unable to log in to the instance (Test_Instance)
 
 ![image](https://github.com/user-attachments/assets/b3b7b5da-9645-4263-9bea-fefd95a54251)
 
+So, now we will log in to another healthy instance (Test_Instance2) using PuTTY, 
+
+and from there, we will try to fix the login issue on the problematic instance (Test_Instance)
+
+![image](https://github.com/user-attachments/assets/b5c1c897-b210-49a9-804d-598bffe163a1)
+
+
+![image](https://github.com/user-attachments/assets/0bec0561-68f6-43e1-88cb-6bd5da136974)
+
+
+
 
