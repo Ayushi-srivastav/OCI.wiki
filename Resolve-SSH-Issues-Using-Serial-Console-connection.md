@@ -11,6 +11,9 @@ As we can see
 
 We're currently unable to log in to the instance (Test_Instance)
 
+![image](https://github.com/user-attachments/assets/c0de4bcb-63ff-4881-ba84-a5165c8086c0)
+
+
 ![image](https://github.com/user-attachments/assets/b3b7b5da-9645-4263-9bea-fefd95a54251)
 
 
