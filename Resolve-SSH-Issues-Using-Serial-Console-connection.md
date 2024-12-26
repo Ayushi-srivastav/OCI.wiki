@@ -151,6 +151,23 @@ Press **ctrl+x**
 ![image](https://github.com/user-attachments/assets/a7e4b5ed-2a48-4a5e-97fa-3359c46fbc0c)
 
 
+As we can see, now we are in **local host** of **problematic instance**(Test_Instance)
+from there we can **fix the issue in sshd file**
+
+But, as we can see in below screen 
+we have **Read only permission** for **sshd_config** file
+
+so, first we have to change the permission using /bin/mount -o remount, rw / command
+
+```
+/bin/mount -o remount, rw /
+```
+
+
+![image](https://github.com/user-attachments/assets/0685b12c-7652-48d5-9bf2-6e5c176c821c)
+
+
+
 
 
 
