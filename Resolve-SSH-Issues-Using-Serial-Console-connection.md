@@ -91,62 +91,67 @@ And then run that command in putty
 ![image](https://github.com/user-attachments/assets/86dddc05-b3e9-4975-94c7-805875d0beab)
 
 
-Type yes 2 times
+Type **yes** 2 times
 
 
 ![image](https://github.com/user-attachments/assets/88812309-46d0-40b5-aa5d-ec0e303c79e1)
 
 
-Now go to the problematic instance and Force Reboot in console
+Now go to the **problematic instance** and **Force Reboot** in console
 
 
 ![image](https://github.com/user-attachments/assets/8ef3354c-9556-4834-9b0f-9fe66cb3a541)
 
 
-And then immediately switch to putty and keep pressing esc (escape key) till we get the below screen
+And then **immediately switch to putty** and **keep pressing esc** (escape key) till we get the below screen
 
 
 ![image](https://github.com/user-attachments/assets/8870037c-9240-4a8d-a10f-92bcaa6dcdf0)
 
 
- Use down arrow to reach to boot manager
+ Use **down arrow** to reach to **boot manager**
 
 
 ![image](https://github.com/user-attachments/assets/1d81e9d3-ad83-4a9e-8396-59dacd573e16)
 
 
-Press enter 
+Press **enter** 
 
 
 ![image](https://github.com/user-attachments/assets/7955aee4-4f47-4901-987b-b4b4c09a11d8)
 
 
 
-Press enter
-And then immidiately press esc
+Press **enter**
+And then **immediately press esc**
 
 
 ![image](https://github.com/user-attachments/assets/3cdd1d4c-9d6b-4ad1-8526-efe0a5fd5a2e)
 
 
-Press e
+Press** e**
 
 
 ![image](https://github.com/user-attachments/assets/66e4e496-7ab7-411a-86db-775987e3953a)
 
 
 
-Use right arrow to reach end of line
-And press space bar and then add init=/bin/bash
+Use **right arrow** to reach **end of lin**e
+And press **space bar** and then add **init=/bin/bash**
 
 
 
 ![image](https://github.com/user-attachments/assets/25cc1b33-d6a9-473e-8234-2c827b801d9b)
 
 
-Press ctrl+x
+Press **ctrl+x**
+
+
 
 ![image](https://github.com/user-attachments/assets/a7e4b5ed-2a48-4a5e-97fa-3359c46fbc0c)
+
+
+
 
 
 
