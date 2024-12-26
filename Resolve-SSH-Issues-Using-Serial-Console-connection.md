@@ -218,7 +218,7 @@ we are now out of local host of problematic instance (Test_Instance) and automat
 
 
 Finally,
-try to log in to problematic instance with **OPC** user and reset the password log in for the same
+log in to problematic instance with **OPC** user and reset the password log in for the same
 
 ![image](https://github.com/user-attachments/assets/5bb79d45-dc97-45e1-90d1-6202e6ff13a8)
 
