@@ -56,6 +56,26 @@ Scroll down, select **Console Connection**, and then choose the **Create Local C
 
 ![image](https://github.com/user-attachments/assets/4ad8eeae-7b7e-4adf-8470-b86da7693221)
 
+![image](https://github.com/user-attachments/assets/e00b1d64-77f8-45f1-a943-8ba32fe1e0c3)
+
+
+![image](https://github.com/user-attachments/assets/bf79b791-a473-46dd-abc0-12a781784eed)
+
+
+![image](https://github.com/user-attachments/assets/919c1de7-9beb-4c7f-9d19-b2ca8ec04483)
+
+
+![image](https://github.com/user-attachments/assets/86dddc05-b3e9-4975-94c7-805875d0beab)
+
+
+![image](https://github.com/user-attachments/assets/88812309-46d0-40b5-aa5d-ec0e303c79e1)
+
+Force Reboot the problematic instance
+And then switch to putty and keep pressing esc
+
+
+
+
 
 
 
