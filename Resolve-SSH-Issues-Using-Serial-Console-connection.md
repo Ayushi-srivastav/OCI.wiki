@@ -85,16 +85,29 @@ click in **three dot** in **right corner of created console connection** and sel
 
 And then run that command in putty 
 
-(Note - Before running this command, check run this command where public and private key created)
+(Note: Before running this command, ensure it is executed where the public and private keys were created)
 
 
 ![image](https://github.com/user-attachments/assets/86dddc05-b3e9-4975-94c7-805875d0beab)
 
 
+Type yes 2 times
+
+
 ![image](https://github.com/user-attachments/assets/88812309-46d0-40b5-aa5d-ec0e303c79e1)
 
-Force Reboot the problematic instance
-And then switch to putty and keep pressing esc
+
+Now go to the problematic instance and Force Reboot in console
+
+
+![image](https://github.com/user-attachments/assets/8ef3354c-9556-4834-9b0f-9fe66cb3a541)
+
+
+And then immediately switch to putty and keep pressing esc (escape key) till we get the below screen
+
+
+![image](https://github.com/user-attachments/assets/8870037c-9240-4a8d-a10f-92bcaa6dcdf0)
+
 
 
 
