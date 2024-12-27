@@ -1,4 +1,6 @@
-![image](https://github.com/user-attachments/assets/3701601c-c87a-49c8-bedd-2218b6a8a9d6)
+Open the Compute section, go to the instance, and click on the right side of the instance page under Developer Tools to select Cloud Shell.
+
+![image](https://github.com/user-attachments/assets/915b337d-9d9a-41ea-8d21-16a909cfdd9b)
 
 
 ![image](https://github.com/user-attachments/assets/f81c4e0c-3821-450d-9632-8ff5f40b40bf)
