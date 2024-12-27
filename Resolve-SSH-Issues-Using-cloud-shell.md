@@ -108,6 +108,19 @@ Use right arrow to reach end of line And press space bar and then add init=/bin/
 
 Press ctrl+x
 
+As we can see, now we are in local host of problematic instance(Test_Instance) from there we can fix the issue in sshd file
+
+But, as we can see in below screen we have Read only permission for sshd_config file
+
+so, first we have to change the permission using /bin/mount -o remount, rw / command
+
+/bin/mount -o remount, rw /
+
+
+Then, run the copy command to overwrite the original file (sshd_config) with the backup file (sshd_configbkpnew)
+
+cp sshd_configbkpnew sshd_config
+
 
 ![image](https://github.com/user-attachments/assets/c6780dd8-4993-4665-a25c-1dba515bbde0)
 
@@ -122,15 +135,31 @@ Press ctrl+x
 ![image](https://github.com/user-attachments/assets/c9bfd858-85f9-4886-b97e-82204dc2b1c1)
 
 
+
 ![image](https://github.com/user-attachments/assets/0b5dc9eb-2670-43ca-b26d-e1275fd7997d)
+
+
+Now, there is no diiference b/w both files
+
+diff sshd_config sshd_configbkp
+Now, switch to the console and delete the created local connection
+
+
 
 ![image](https://github.com/user-attachments/assets/68ad4c60-95bf-4d48-a351-3c4046329120)
 
 
+Then Force reboot the problematic instance (test_Instance)
+
+
 ![image](https://github.com/user-attachments/assets/91057a79-7f3a-4032-8e68-d267adba2fc5)
+
+and you can see in putty we are now out of local host of problematic instance (Test_Instance) and automatically switched to healthy instance (Test_Instance2)
 
 
 ![image](https://github.com/user-attachments/assets/500cd354-d838-4aaa-a6cd-6747adbca922)
+
+Finally, log in to problematic instance with OPC user and reset the password log in for the same
 
 
 ![image](https://github.com/user-attachments/assets/32d4e0e6-44e7-4698-9c67-5fd346ae030f)
