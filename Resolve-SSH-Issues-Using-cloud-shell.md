@@ -161,11 +161,13 @@ cp sshd_configbkpnew sshd_config
 Now, there is no diiference b/w both files
 
 diff sshd_config sshd_configbkp
-Now, switch to the console and delete the created local connection
 
 
 
 ![image](https://github.com/user-attachments/assets/68ad4c60-95bf-4d48-a351-3c4046329120)
+
+
+Now, switch to the console and delete the created local connection
 
 
 
