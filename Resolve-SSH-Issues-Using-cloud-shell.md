@@ -88,15 +88,16 @@ Now go to the problematic instance and Force Reboot in console
 
 And then immediately switch to cloud shell and keep pressing esc (escape key) till we get the below screen
 
+
+
+![image](https://github.com/user-attachments/assets/862b0b71-1d93-4b6b-81e5-5ebb450da2c5)
+
+
+
 Use down arrow to reach to boot manager
 
 
 ![image](https://github.com/user-attachments/assets/3b9884a1-e828-41de-b774-2f43b40d4956)
-
-
-
-
-![image](https://github.com/user-attachments/assets/862b0b71-1d93-4b6b-81e5-5ebb450da2c5)
 
 
 Press enter
