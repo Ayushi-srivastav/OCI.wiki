@@ -1,6 +1,13 @@
 ![image](https://github.com/user-attachments/assets/3701601c-c87a-49c8-bedd-2218b6a8a9d6)
 
+
 ![image](https://github.com/user-attachments/assets/f81c4e0c-3821-450d-9632-8ff5f40b40bf)
+
+First we will create public and private key using command ssh-keygen
+```
+ssh-keygen
+```
+
 
 ![image](https://github.com/user-attachments/assets/68870bd5-686f-4639-bef3-aec066c76da6)
 
