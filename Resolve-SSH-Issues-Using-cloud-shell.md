@@ -86,7 +86,7 @@ Now go to the problematic instance and Force Reboot in console
 
 
 
-And then immediately switch to putty and keep pressing esc (escape key) till we get the below screen
+And then immediately switch to cloud shell and keep pressing esc (escape key) till we get the below screen
 
 Use down arrow to reach to boot manager
 
