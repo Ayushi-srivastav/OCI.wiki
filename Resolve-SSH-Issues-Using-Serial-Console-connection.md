@@ -182,17 +182,6 @@ Now, there is no **diiference** b/w both files
 diff sshd_config sshd_configbkp
 ```
 
-Lastly
-**restart** the **sshd service**
-
-```
-systemctl restart sshd
-```
-
-
-![image](https://github.com/user-attachments/assets/f400a709-450b-41c5-90a3-1abe83a52055)
-
-
 
 Now,
 switch to the console and **delete** the **created local connection**
