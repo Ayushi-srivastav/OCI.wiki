@@ -11,9 +11,17 @@ ssh-keygen
 
 ![image](https://github.com/user-attachments/assets/68870bd5-686f-4639-bef3-aec066c76da6)
 
+
 and now we can see , public & private key is created
 
+
 ![image](https://github.com/user-attachments/assets/bce8d687-9e9f-4532-95c4-5376466505f5)
+
+And then, open the problematic instance (Test_Instance) in the console.
+
+Scroll down, select Console Connection, and then choose the Create Local Connection option
+
+
 
 ![image](https://github.com/user-attachments/assets/accc3a9b-5c91-4df0-8873-2663f883abae)
 
