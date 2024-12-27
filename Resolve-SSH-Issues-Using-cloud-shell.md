@@ -49,6 +49,13 @@ click in three dot in right corner of created console connection and select copy
 
 ![image](https://github.com/user-attachments/assets/6fa214b0-6b48-4daf-a12f-643654ef7375)
 
+
+And then run that command in cloud shell
+
+(Note: Before running this command, ensure it is executed where the public and private keys were created)
+
+
+
 ![image](https://github.com/user-attachments/assets/96ea8014-9d9e-4ba0-b884-0ab457cdf34b)
 
 ![image](https://github.com/user-attachments/assets/22c972f1-2236-400d-85df-749b84d373ff)
