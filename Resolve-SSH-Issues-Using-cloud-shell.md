@@ -36,6 +36,12 @@ Scroll down, select Console Connection, and then choose the Create Local Connect
 ![image](https://github.com/user-attachments/assets/54cace13-8d95-41ec-8e5b-7b322c6d0ea2)
 
 
+After that we will copy the public key using cat command
+
+
+![image](https://github.com/user-attachments/assets/fc3afbac-ad1a-42c8-ad44-b045a048363e)
+
+
 Now,
 
 select the Paste Public Key option and paste the public key that we generated in the healthy instance using the ssh-keygen command
