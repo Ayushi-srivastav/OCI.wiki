@@ -37,7 +37,12 @@ select the Paste Public Key option and paste the public key that we generated in
 
 ![image](https://github.com/user-attachments/assets/74c64601-44d8-4bf4-a35a-6ecbbdef826a)
 
+
+console connection is created and active
+
 ![image](https://github.com/user-attachments/assets/541a9bf7-c4bf-4818-b453-91159d85bc13)
+
+
 
 ![image](https://github.com/user-attachments/assets/6fa214b0-6b48-4daf-a12f-643654ef7375)
 
