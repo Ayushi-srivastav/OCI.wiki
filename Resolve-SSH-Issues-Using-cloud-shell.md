@@ -168,20 +168,26 @@ Now, switch to the console and delete the created local connection
 ![image](https://github.com/user-attachments/assets/68ad4c60-95bf-4d48-a351-3c4046329120)
 
 
-Then Force reboot the problematic instance (test_Instance)
-
 
 ![image](https://github.com/user-attachments/assets/91057a79-7f3a-4032-8e68-d267adba2fc5)
 
-and you can see in putty we are now out of local host of problematic instance (Test_Instance) and automatically switched to healthy instance (Test_Instance2)
+
+Then Force reboot the problematic instance (test_Instance)
+
 
 
 ![image](https://github.com/user-attachments/assets/500cd354-d838-4aaa-a6cd-6747adbca922)
 
-Finally, log in to problematic instance with OPC user and reset the password log in for the same
+and you can see in putty we are now out of local host of problematic instance (Test_Instance) and automatically switched to healthy instance (Test_Instance2)
+
+
 
 
 ![image](https://github.com/user-attachments/assets/32d4e0e6-44e7-4698-9c67-5fd346ae030f)
+
+
+Finally, log in to problematic instance with OPC user and reset the password log in for the same
+
 
 ![image](https://github.com/user-attachments/assets/b4bf4f7c-210e-4612-93d7-b75cbe865af0)
 
