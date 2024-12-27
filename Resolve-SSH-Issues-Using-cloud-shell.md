@@ -44,11 +44,9 @@ Scroll down, select Console Connection, and then choose the Create Local Connect
 
 
 
-
-
 Now,
 
-select the Paste Public Key option and paste the public key that we generated in the healthy instance using the ssh-keygen command
+select the Paste Public Key option and paste the public key that we generated in the cloud shell using the ssh-keygen command
 
 
 ![image](https://github.com/user-attachments/assets/74c64601-44d8-4bf4-a35a-6ecbbdef826a)
