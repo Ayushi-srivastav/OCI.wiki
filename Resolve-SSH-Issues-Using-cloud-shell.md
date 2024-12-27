@@ -180,15 +180,16 @@ Then Force reboot the problematic instance (test_Instance)
 
 ![image](https://github.com/user-attachments/assets/500cd354-d838-4aaa-a6cd-6747adbca922)
 
-and you can see in putty we are now out of local host of problematic instance (Test_Instance) and automatically switched to healthy instance (Test_Instance2)
 
+
+and you can see in putty we are now out of local host of problematic instance (Test_Instance) and automatically switched to cloud shell
 
 
 
 ![image](https://github.com/user-attachments/assets/32d4e0e6-44e7-4698-9c67-5fd346ae030f)
 
 
-Finally, log in to problematic instance with OPC user and reset the password log in for the same
+Finally, log in to problematic instance with root user 
 
 
 ![image](https://github.com/user-attachments/assets/b4bf4f7c-210e-4612-93d7-b75cbe865af0)
