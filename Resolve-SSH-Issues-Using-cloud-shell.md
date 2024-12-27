@@ -58,28 +58,64 @@ And then run that command in cloud shell
 
 ![image](https://github.com/user-attachments/assets/96ea8014-9d9e-4ba0-b884-0ab457cdf34b)
 
+
+Type yes 2 times
+
+
 ![image](https://github.com/user-attachments/assets/22c972f1-2236-400d-85df-749b84d373ff)
+
+
+Now go to the problematic instance and Force Reboot in console
+
 
 ![image](https://github.com/user-attachments/assets/e80fa557-5c3f-45c1-8484-3bb6fddaad06)
 
+
+
+And then immediately switch to putty and keep pressing esc (escape key) till we get the below screen
+
+
+
 ![image](https://github.com/user-attachments/assets/862b0b71-1d93-4b6b-81e5-5ebb450da2c5)
+
+
+Use down arrow to reach to boot manager
 
 
 ![image](https://github.com/user-attachments/assets/f8bfd38c-6c29-4cab-88c4-c30b42f7b50d)
 
 
+Press enter
+
+
 ![image](https://github.com/user-attachments/assets/ed900bec-a7c5-419b-b2ea-124b23caee57)
+
+
+Press enter And then immediately press esc
 
 
 ![image](https://github.com/user-attachments/assets/288b1438-1327-41dc-9dd3-86b74a2cb743)
 
 
+Press e
+
+
 ![image](https://github.com/user-attachments/assets/9d941531-7fdb-4716-a13f-083191462314)
+
+
+Use right arrow to reach end of line And press space bar and then add init=/bin/bash
+
 
 
 ![image](https://github.com/user-attachments/assets/c6780dd8-4993-4665-a25c-1dba515bbde0)
 
+
+Press ctrl+x
+
+
 ![image](https://github.com/user-attachments/assets/1adc4a58-94a0-4555-b15f-9930e227e076)
+
+
 
 
 ![image](https://github.com/user-attachments/assets/c9bfd858-85f9-4886-b97e-82204dc2b1c1)
