@@ -4,7 +4,7 @@ Step 1. File system hierarchy
 
 
  **Linux File System**
-									
+
  bin
 ├── boot
 ├── dev
