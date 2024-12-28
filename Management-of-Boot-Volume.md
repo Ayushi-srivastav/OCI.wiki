@@ -1,6 +1,6 @@
 # Steps to Manage of Boot volume
 
-Step 1. File system hierarchy
+Step 1. File system hierarchy for boot volume for reference
 
 
  **Linux File System**
