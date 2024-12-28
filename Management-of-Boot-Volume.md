@@ -5,32 +5,3 @@ Step 1. File system hierarchy
 
  **Linux File System**
 
- bin
-├── boot
-├── dev
-├── etc
-   ├── passwd
-   ├── fstab
-   └── hosts
-├── home
-   └── username
-├── lib
-├── media
-├── mnt
-├── opt
-├── proc
-├── root
-├── run
-├── sbin
-├── srv
-├── sys
-├── tmp
-├── usr
-   ├── bin
-   ├── lib
-   ├── local
-   └── sbin
-└── var
-    ├── log
-    ├── spool
-    └── tmp
