@@ -12,11 +12,11 @@ Step 1. File system hierarchy
 ├── boot
 ├── dev
 ├── etc
-   ├── passwd
-   ├── fstab
-   └── hosts
+    ├── passwd
+    ├── fstab
+    └── hosts
 ├── home
-   └── username
+    └── username
 ├── lib
 ├── media
 ├── mnt
@@ -29,11 +29,11 @@ Step 1. File system hierarchy
 ├── sys
 ├── tmp
 ├── usr
-   ├── bin
-   ├── lib
-   ├── local
-   └── sbin
+    ├── bin
+    ├── lib
+    ├── local
+    └── sbin
 └── var
-    ├── log
-    ├── spool
-    └── tmp
+     ├── log
+     ├── spool
+     └── tmp
