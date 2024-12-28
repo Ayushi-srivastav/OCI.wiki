@@ -5,3 +5,5 @@ Step 1. File system hierarchy
 
  **Linux File System**
 
+![image](https://github.com/user-attachments/assets/a63117b0-c3a0-4085-b230-e5e447fdf4ed)
+
