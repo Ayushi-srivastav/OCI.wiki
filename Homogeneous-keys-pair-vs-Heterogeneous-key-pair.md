@@ -30,9 +30,10 @@ A heterogeneous key pair means the keys are of different types or used for diffe
 
 In OCI, you might use an RSA key pair to securely exchange a secret key and an ECDSA key pair to sign data to ensure it hasn't been tampered with.
 
-  **Practical Examples in OCI**
+  ### **Practical Examples in OCI**
 
-###  Homogeneous Key Pair Example:
+ **Homogeneous Key Pair Example:**
+
 1. **Creating an RSA Key Pair in OCI Vault**:
 
    - Go to the OCI Console.
@@ -45,7 +46,7 @@ In OCI, you might use an RSA key pair to securely exchange a secret key and an E
    - Use the RSA public key to encrypt data.
    - Use the RSA private key to decrypt the data.
 
-#### Heterogeneous Key Pair Example:
+ **Heterogeneous Key Pair Example:**
 
 1. **Using Different Keys for Different Purposes**:
    - Create an RSA key pair for encrypting data.
