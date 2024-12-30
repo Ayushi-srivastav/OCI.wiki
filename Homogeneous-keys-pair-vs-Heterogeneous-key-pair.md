@@ -1,4 +1,6 @@
 # Homogeneous Key Pair in OCI
+***
+
 
 A homogeneous key pair means both keys (public and private) are of the same type and are used together in the same way. They are like a matching set.
 
