@@ -4,7 +4,7 @@
 
 A homogeneous key pair means both keys (public and private) are of the same type and are used together in the same way. They are like a matching set.
 
-## Example:
+ Example:
 
   - **RSA Key Pair**: Both keys are created using the RSA algorithm.
   - **Public Key**: Used to encrypt data or verify a signature.
@@ -20,7 +20,7 @@ In OCI, you might create an RSA key pair in the OCI Vault. Both keys are RSA key
 
 A heterogeneous key pair means the keys are of different types or used for different purposes. They are like a mixed set.
 
-##  Example:
+  Example:
   - **RSA Key for Encryption**: An RSA key pair is used to encrypt and decrypt data.
   - **Public Key**: Encrypts data.
   - **Private Key**: Decrypts data.
