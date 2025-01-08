@@ -16,7 +16,7 @@ Security: Not secure, as it transmits data, including passwords, in plain text. 
 
 
 
-# Ping :
+# `Ping` :
 
 
 Purpose: Used to test the reachability of a host on an IP network and measure the round-trip time for messages sent from the source to the destination.
