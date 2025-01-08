@@ -1,0 +1,1 @@
+Port reachability within subnet(telnet)
