@@ -5,7 +5,7 @@
 
 Structure: Divides data into fixed-size blocks, each with a unique identifier.
 
-Data Type: Typically used for structured data.
+Data Type: Typically used for `**structured**` data.
 
 Use Case: Ideal for applications requiring frequent read/write operations, such as databases and virtual machines.
 
