@@ -1,4 +1,4 @@
-# Telnet :
+# `Telnet` :
 
 
 Purpose: Used to establish a remote connection to a server or network device for management and troubleshooting.
