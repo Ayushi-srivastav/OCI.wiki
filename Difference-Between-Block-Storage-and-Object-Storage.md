@@ -23,7 +23,7 @@ Example: SAN (Storage Area Network).
 
 Structure: Stores data as objects, each with unique metadata and an identifier.
 
-Data Type: Suitable for unstructured data.
+Data Type: Suitable for `**unstructured**` data.
 
 Use Case: Suitable for storing large volumes of unstructured data, such as photos, videos, and backups.
 
