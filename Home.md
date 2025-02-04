@@ -20,6 +20,8 @@ Explore, learn, and don't hesitate to engage with the content. Together, we'll m
 Happy browsing and learning!
 
 
+Connect with me via email: 📧 ayushihalifax23@gmail.com. Let's connect!
+
 
 Best regards, 
 
